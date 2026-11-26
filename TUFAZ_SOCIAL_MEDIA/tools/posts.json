@@ -1,0 +1,671 @@
+{
+  "not": "İlk 12 gönderinin tek kaynağı. 08_ILK_12_GONDERI.md ve assets/posts + assets/carousels bu dosyadan üretilir. Metni burada değiştirin, sonra: python3 tools/build_08.py && node tools/render_assets.js",
+  "posts": [
+    {
+      "id": "G01",
+      "sira": 1,
+      "format": "carousel",
+      "sabit": 1,
+      "zemin": "gece",
+      "seri": "TUFAZ NEDİR",
+      "is": "1, 4, 5",
+      "amac": "Teklifin en net açıklaması. Profile gelen herkesin ilk baktığı gönderi.",
+      "hedef": "Tüm ilk dalga segmentleri; ağırlıkla kafe sahibi.",
+      "baslik": "Kasan 6 ekranda",
+      "alt_baslik": "Adisyondan kapanışa, TUFAZ ne yapıyor?",
+      "ekran": "Masa planı, adisyon, QR menü, yazıcı/KDS, stok, rapor (prototip ekranlarının TUFAZ markalı temsili kırpıntıları; yayından önce gerçek TUFAZ ekranıyla değiştirilir)",
+      "slides": [
+        {
+          "t": "kapak",
+          "h": "Kasan 6 ekranda",
+          "b": "Adisyondan kapanışa, TUFAZ ne yapıyor?"
+        },
+        {
+          "t": "baglam",
+          "h": "Çoğu işletmede kasa akşam sayılır.",
+          "b": "Gün içinde ne olduğu kâğıtta kalır. Bu 6 ekran onu kâğıttan çıkarıyor."
+        },
+        {
+          "t": "icerik",
+          "h": "1 · Masa planı",
+          "b": "Boş, dolu, hesap bekliyor. Ödenmeden kalkılan masa kırmızı kalır.",
+          "ui": "masa"
+        },
+        {
+          "t": "icerik",
+          "h": "2 · Adisyon",
+          "b": "Ürün ekle, masayı taşı, indirimi yaz, ödemeyi al. İptal edilen adisyonun nedeni kayda geçer.",
+          "ui": "adisyon"
+        },
+        {
+          "t": "icerik",
+          "h": "3 · QR menü",
+          "b": "Müşteri menüyü telefonunda açar. Garson çağırır, hesap ister, isterse sipariş verir.",
+          "ui": "qr"
+        },
+        {
+          "t": "icerik",
+          "h": "4 · Mutfak ve yazıcı",
+          "b": "Çay ocağa, tost mutfağa. Her kategori kendi yazıcısına gider.",
+          "ui": "mutfak"
+        },
+        {
+          "t": "icerik",
+          "h": "5 · Stok ve fire",
+          "b": "Çöpe gideni yaz. Minimum stoğa inen ürün uyarı verir.",
+          "ui": "stok"
+        },
+        {
+          "t": "icerik",
+          "h": "6 · Rapor",
+          "b": "Ürün başına kâr, saatlik yoğunluk, ödeme tipi. İstediğinde CSV olarak senin.",
+          "ui": "rapor"
+        },
+        {
+          "t": "ozet",
+          "h": "Özet",
+          "fis": [
+            [
+              "Masa planı",
+              "✓"
+            ],
+            [
+              "Adisyon + iptal nedeni",
+              "✓"
+            ],
+            [
+              "QR menü + garson çağır",
+              "✓"
+            ],
+            [
+              "Mutfak / yazıcı",
+              "✓"
+            ],
+            [
+              "Stok + fire",
+              "✓"
+            ],
+            [
+              "Rapor + CSV",
+              "✓"
+            ]
+          ],
+          "toplam": [
+            "TEK EKRAN",
+            "6/6"
+          ]
+        },
+        {
+          "t": "cta",
+          "h": "15 dakika, kendi menünle.",
+          "b": "Demo için yorumlara KASA yaz.",
+          "kelime": "KASA"
+        }
+      ],
+      "caption": "Adisyon, mutfak, stok ve kasa. Bir kafede gün içinde olan her şey bu 6 ekrandan geçiyor.\n\nKaydırdıkça sırayla: masa planı, adisyon, QR menü, mutfak ve yazıcı, stok ve fire, rapor. Hepsi aynı adisyon programının parçası, ayrı ayrı ücretli eklenti değil.\n\nKafe, çay bahçesi ve kahvaltı salonları için yapıyoruz. Ankara'dayız.\n\nYorumlara KASA yaz, 15 dakikalık demoyu senin menünle hazırlayalım.\n\n#adisyonprogramı #kafeişletmeciliği #restoranyazılımı #qrmenü",
+      "cta": "Yorumlara KASA yaz (otomatik DM: kontrol listesi + demo sorusu)",
+      "anahtar": [
+        "adisyon programı",
+        "kafe",
+        "QR menü"
+      ],
+      "alt_text": "Lacivert zeminde 'Kasan 6 ekranda' başlığı. Kaydırıldığında TUFAZ'ın masa planı, adisyon, QR menü, mutfak yazıcısı, stok ve rapor ekranları tek tek gösteriliyor.",
+      "prompt": "Kullanılmaz: bu gönderi yalnızca gerçek ürün ekranıyla yapılır.",
+      "ab": "Kapak B: 'Bir kafenin günü, 6 ekranda'. Ölçüt: kapaktan 2. sayfaya geçiş (carousel'de erişim başına kaydetme ve gönderim)."
+    },
+    {
+      "id": "G02",
+      "sira": 2,
+      "format": "reel",
+      "sabit": 3,
+      "zemin": "gece",
+      "reel": "R01",
+      "seri": "BİZ KİMİZ",
+      "is": "1",
+      "amac": "Kişiye giriş. Yeni markanın en büyük açığı güven; yüz ve isim kapatır.",
+      "hedef": "Profile ilk kez gelen herkes.",
+      "baslik": "Neden bir adisyon programı daha?",
+      "alt_baslik": "Kurucu kameraya, 30 saniye.",
+      "ekran": "Yok (yüz). Son 4 saniye masa planı ekranı.",
+      "kapak": "Neden bir program daha?",
+      "caption": "Piyasada onlarca adisyon programı var, biliyoruz. Neden bir tane daha yaptığımızı 30 saniyede anlattım.\n\nKısaca: kafe ve çay bahçesi sahipleri bize hep aynı şeyi söyledi. Program çok, ama akşam kasa tutmayınca nedenini gösteren yok. Telefonu açan da yok.\n\nTUFAZ'ı Ankara'da, bu iki derdi çözmek için yapıyoruz. Fiyatımızı yazıyoruz, demoyu kendimiz yapıyoruz.\n\nSen en çok neye kızıyorsun? Yorumlara yaz, her birine ben cevap vereceğim.\n\n#adisyonprogramı #kafeişletmeciliği #ankara",
+      "cta": "Yorumlara en çok neye kızdığını yaz",
+      "anahtar": [
+        "adisyon programı",
+        "kafe"
+      ],
+      "alt_text": "TUFAZ'ın kurucusu kameraya konuşuyor; sonunda masa planı ekranı görünüyor.",
+      "prompt": "Kullanılmaz: kurucunun gerçek görüntüsü şart.",
+      "ab": "Hook B: 'Her akşam kasa sayan bir patronun oğluyum.' (yalnızca gerçekse). Ölçüt: 3 saniye tutma."
+    },
+    {
+      "id": "G03",
+      "sira": 3,
+      "format": "reel",
+      "sabit": 0,
+      "zemin": "kagit",
+      "reel": "R02",
+      "seri": "KASA KAPANIŞI",
+      "is": "1",
+      "amac": "Erişim. Takipçi olmayan kafe sahiplerine ulaşmak, gönderim almak.",
+      "hedef": "Kafe ve kahvaltı salonu sahibi.",
+      "baslik": "Kasa neden tutmuyor?",
+      "alt_baslik": "Kapanışta açık çıkmasının 4 sıradan nedeni.",
+      "ekran": "İptal nedeni, fire hareketi, ödeme tipi dağılımı.",
+      "kapak": "Kasa neden tutmuyor?",
+      "caption": "Kasa kapanışında açık çıkıyorsa çoğu zaman hırsızlık değil, kayıtsızlıktır. Videoda en sık 4 nedeni saydım.\n\nİkram yazılmıyor, fire yazılmıyor, kartla nakit karışıyor, ödemeden kalkan masa fark edilmiyor. Dördü de kafe ve restoranlarda her gün oluyor.\n\nBu listeyi ortağına veya kasiyerine gönder, bu akşam kapanışta birlikte bakın.\n\n#kafeişletmeciliği #restoranişletmeciliği #kasakapanışı",
+      "cta": "Ortağına / kasiyerine gönder (send)",
+      "anahtar": [
+        "kasa kapanışı",
+        "kafe",
+        "restoran"
+      ],
+      "alt_text": "Kâğıt rengi zeminde fiş tasarımı; 'Kasa neden tutmuyor?' başlığı ve dört satır neden.",
+      "prompt": "Arka plan için (yalnızca gerçek çekim yoksa): 'Close-up of a cafe owner's hands counting Turkish lira banknotes and coins next to a thermal receipt printer on a wooden counter, late night, warm tungsten light, shallow depth of field, documentary photo style, no faces, no logos.'",
+      "ab": "Hook B (#23 The Statistic): yalnızca gerçek bir saha anketi rakamı olursa. Ölçüt: erişim başına gönderim."
+    },
+    {
+      "id": "G04",
+      "sira": 4,
+      "format": "carousel",
+      "sabit": 2,
+      "zemin": "kagit",
+      "seri": "KAYIP KAÇAK",
+      "is": "1, 3",
+      "amac": "Kaydetme ve gönderim. Ay sonunda tekrar açılacak bir kontrol listesi.",
+      "hedef": "Kafe, restoran, kahvaltı salonu sahibi.",
+      "baslik": "Kasadan kaçan 7 kalem",
+      "alt_baslik": "Hiçbiri hırsızlık değil. Hepsi kayıtsızlık.",
+      "ekran": "Yok. Tamamen öğretici; son sayfada fiş.",
+      "slides": [
+        {
+          "t": "kapak",
+          "h": "Kasadan kaçan 7 kalem",
+          "b": "Hiçbiri hırsızlık değil. Hepsi kayıtsızlık."
+        },
+        {
+          "t": "baglam",
+          "h": "Ciro iyi, hesapta para yok.",
+          "b": "Ay sonu bu farkın çoğu aşağıdaki 7 yerde birikir."
+        },
+        {
+          "t": "icerik",
+          "h": "1 · Yazılmayan ikram",
+          "b": "Müdavime çay, personele tost. Yazılmazsa stok düşer, kasa artmaz."
+        },
+        {
+          "t": "icerik",
+          "h": "2 · Yazılmayan fire",
+          "b": "Yanan tost, dökülen süt, bayatlayan pasta. Yazılmazsa 'eksik' görünür."
+        },
+        {
+          "t": "icerik",
+          "h": "3 · Porsiyon kayması",
+          "b": "Tarif 18 gram diyor, bardağa 22 gram giriyor. Fark her bardakta tekrar eder."
+        },
+        {
+          "t": "icerik",
+          "h": "4 · Yanlış giden sipariş",
+          "b": "Mutfağa yanlış giden tabak iki kez maliyet: ürün ve zaman."
+        },
+        {
+          "t": "icerik",
+          "h": "5 · Ödemeden kalkan masa",
+          "b": "En çok yoğun saatte olur. Fark edildiğinde masa çoktan dolmuştur."
+        },
+        {
+          "t": "icerik",
+          "h": "6 · Eski fiyat",
+          "b": "Menü fiyatı arttı, kasadaki fiyat aynı kaldı. Her satışta küçük bir kayıp."
+        },
+        {
+          "t": "icerik",
+          "h": "7 · Karışan ödeme tipi",
+          "b": "Kart yazılıp nakit alınan hesap. Akşam iki kasa da tutmaz."
+        },
+        {
+          "t": "ozet",
+          "h": "Ay sonu kontrolü",
+          "fis": [
+            [
+              "Yazılmayan ikram",
+              "?"
+            ],
+            [
+              "Yazılmayan fire",
+              "?"
+            ],
+            [
+              "Porsiyon kayması",
+              "?"
+            ],
+            [
+              "Yanlış sipariş",
+              "?"
+            ],
+            [
+              "Ödemeden kalkan masa",
+              "?"
+            ],
+            [
+              "Eski fiyat",
+              "?"
+            ],
+            [
+              "Karışan ödeme tipi",
+              "?"
+            ]
+          ],
+          "toplam": [
+            "TOPLAM",
+            "₺ ? ? ?"
+          ],
+          "alt": "Kaydet. Ay sonunda bu listeyle kasana bak."
+        }
+      ],
+      "caption": "Ay sonu ciro iyi ama hesapta para yoksa, kasa açığı büyük ihtimalle bu 7 kalemde.\n\nHiçbiri hırsızlık değil. İkram, fire, porsiyon, yanlış sipariş, ödemeden kalkan masa, eski fiyat ve karışan ödeme tipi. Hepsi kayda girmediği için görünmüyor.\n\nKafe ve restoran sahipleriyle en çok konuştuğumuz konu bu; maliyet kontrolünün ilk adımı da. Son sayfa bir fiş; her satıra kendi tahminini yaz.\n\nKaydet, ay sonunda kasana bu listeyle bak.\n\n#kafeişletmeciliği #restoranişletmeciliği #maliyetkontrolü #adisyonprogramı",
+      "cta": "Kaydet",
+      "anahtar": [
+        "kasa açığı",
+        "kafe",
+        "maliyet"
+      ],
+      "alt_text": "Kâğıt rengi zeminde 'Kasadan kaçan 7 kalem' başlığı. Sonraki sayfalarda yedi kayıp türü, son sayfada boş bir fiş.",
+      "prompt": "Kullanılmaz: tipografik tasarım.",
+      "ab": "Kapak B: 'Ay sonu paran nereye gidiyor?' Ölçüt: erişim başına kaydetme."
+    },
+    {
+      "id": "G05",
+      "sira": 5,
+      "format": "reel",
+      "sabit": 0,
+      "zemin": "gece",
+      "reel": "R03",
+      "seri": "EKRANDA",
+      "is": "5",
+      "amac": "Ürün gösterimi. En güçlü demo anı: telefondan garson çağırma ve hesap isteme.",
+      "hedef": "Kafe, çay bahçesi, kahvaltı salonu.",
+      "baslik": "El kaldırmaya son",
+      "alt_baslik": "Masadaki QR'dan garson çağır, hesap iste.",
+      "ekran": "Telefonda QR menü (garson çağır, hesap iste), kasada masa durumu değişimi.",
+      "kapak": "El kaldırmaya son",
+      "caption": "Müşteri el kaldırıyor, garson görmüyor, masa bekliyor. Bunu QR menüyle nasıl kestiğimizi gerçek telefonla gösterdim.\n\nMasadaki QR'ı okutan müşteri menüyü açıyor, garson çağırma ya da hesap isteme butonuna basıyor. Kasadaki ekranda o masanın durumu anında değişiyor.\n\nÇay bahçesi ve kahvaltı salonu gibi masası çok, garsonu az işletmeler için yaptık.\n\nKendi masalarında denemek istersen yorumlara KASA yaz.\n\n#qrmenü #kafeişletmeciliği #çaybahçesi #adisyonprogramı",
+      "cta": "Yorumlara KASA yaz",
+      "anahtar": [
+        "QR menü",
+        "garson çağırma",
+        "çay bahçesi"
+      ],
+      "alt_text": "Bir müşteri masadaki QR kodu telefonla okutuyor, 'Garson Çağır' butonuna basıyor; kasa ekranında masa rengi değişiyor.",
+      "prompt": "B-roll (gerçek çekim yoksa): 'A smartphone held over a wooden cafe table scanning a small QR code stand, Turkish tea glass in the background, natural daylight, realistic photo, no visible brand names.'",
+      "ab": "Hook B (#18 Cold Open Demo): ilk kare doğrudan telefonda 'Hesap İste' butonuna basan parmak. Ölçüt: 3 saniye tutma."
+    },
+    {
+      "id": "G06",
+      "sira": 6,
+      "format": "carousel",
+      "sabit": 0,
+      "zemin": "kagit",
+      "seri": "KAYIP KAÇAK",
+      "is": "3",
+      "amac": "Eğitim + kaydetme. Stok ve fire alışkanlığı.",
+      "hedef": "Kafe, pastane, kahvaltı salonu.",
+      "baslik": "Çöpe gideni yaz",
+      "alt_baslik": "Fire kaydı, 5 adımda.",
+      "ekran": "Stok ekranı: fire/zayi hareketi, minimum stok uyarısı.",
+      "slides": [
+        {
+          "t": "kapak",
+          "h": "Çöpe gideni yaz",
+          "b": "Fire kaydı, 5 adımda."
+        },
+        {
+          "t": "baglam",
+          "h": "Yazılmayan fire 'kayıp' olur.",
+          "b": "Yazılan fire ise bir karar olur: neyi az üreteceğini söyler."
+        },
+        {
+          "t": "icerik",
+          "h": "1 · Her akşam aynı saatte",
+          "b": "Kapanıştan 10 dakika önce, tek kişi. Herkes yazarsa kimse yazmaz."
+        },
+        {
+          "t": "icerik",
+          "h": "2 · Sebebiyle yaz",
+          "b": "Yandı, döküldü, bayatladı, iade. Sebep, çözümü gösterir."
+        },
+        {
+          "t": "icerik",
+          "h": "3 · Adet değil, birim",
+          "b": "3 dilim değil, 0,375 pasta. Maliyet birimden hesaplanır."
+        },
+        {
+          "t": "icerik",
+          "h": "4 · Haftalık tek rakam",
+          "b": "Pazartesi sabahı tek soru: geçen hafta kaç liralık fire?"
+        },
+        {
+          "t": "icerik",
+          "h": "5 · En çok fire veren 3 ürün",
+          "b": "Ya üretimi azalt, ya tarifi değiştir, ya menüden çıkar."
+        },
+        {
+          "t": "icerik",
+          "h": "TUFAZ'da bugün",
+          "b": "Stok ekranında fire hareketi ve minimum stok uyarısı var. Reçeteye göre otomatik düşüm üzerinde çalışıyoruz.",
+          "ui": "stok"
+        },
+        {
+          "t": "ozet",
+          "h": "Fire fişi",
+          "fis": [
+            [
+              "Ne zaman",
+              "Her akşam"
+            ],
+            [
+              "Kim",
+              "Tek kişi"
+            ],
+            [
+              "Nasıl",
+              "Sebebiyle"
+            ],
+            [
+              "Birim",
+              "Gram / adet"
+            ],
+            [
+              "Bakış",
+              "Pazartesi"
+            ]
+          ],
+          "toplam": [
+            "KARAR",
+            "3 ürün"
+          ],
+          "alt": "Kaydet, pazartesi sabahı aç."
+        }
+      ],
+      "caption": "Kafede fire hiç bitmez. Bitmesi gereken şey, firenin kâğıtta kalması.\n\nFire kaydını 5 adımda anlattım: her akşam aynı saatte, sebebiyle, birim olarak, haftalık tek rakam ve en çok fire veren 3 ürün. Pastane ve kahvaltı salonlarında stok takibine başlamanın 0 liralık yolu bu.\n\nTUFAZ'da stok ekranında fire hareketi ve minimum stok uyarısı var. Reçeteye göre otomatik düşüm üzerinde çalışıyoruz.\n\nKaydet, pazartesi sabahı aç.\n\n#stoktakibi #kafeişletmeciliği #pastane #maliyetkontrolü",
+      "cta": "Kaydet",
+      "anahtar": [
+        "stok takibi",
+        "fire",
+        "pastane"
+      ],
+      "alt_text": "Kâğıt zeminde 'Çöpe gideni yaz' başlığı; içeride fire kaydının beş adımı ve stok ekranından bir kırpıntı.",
+      "prompt": "Kullanılmaz: tipografik tasarım + ürün ekranı.",
+      "ab": "Kapak B: 'Fire bitmez. Kâğıtta kalması biter.' Ölçüt: erişim başına kaydetme."
+    },
+    {
+      "id": "G07",
+      "sira": 7,
+      "format": "reel",
+      "sabit": 0,
+      "zemin": "neon",
+      "reel": "R04",
+      "seri": "SİZE SORUYORUZ",
+      "is": "1",
+      "amac": "Segment araştırması + erken erişim. Rakiplerin hiç konuşmadığı okey ve oyun salonu kitlesi.",
+      "hedef": "Okey / oyun salonu, kahvehane işletmecisi.",
+      "baslik": "Masa saatini kim tutuyor?",
+      "alt_baslik": "Okey salonu işletenlere soru.",
+      "ekran": "Yok. Gerçek okey salonunda izinli çekim.",
+      "kapak": "Masa saatini kim tutuyor?",
+      "caption": "Okey salonu ya da oyun salonu işletenlere sorum var: masa saatini ve oyun ücretini nasıl tutuyorsun?\n\nDefter mi, kafadan mı, bir program mı? Gece 2'de kapanışta 3 çay, 2 saat oyun ve 1 tost aynı hesapta karışıyor mu?\n\nBu segment için TUFAZ Play'i geliştiriyoruz ve önce sizin nasıl çalıştığınızı öğrenmek istiyoruz. Henüz yok, satmıyoruz, soruyoruz.\n\nYorumlara nasıl tuttuğunu yaz. En çok gelen yönteme göre tasarlayacağız.\n\n#okeysalonu #kahvehane #oyunsalonu #adisyonprogramı",
+      "cta": "Yorumlara yöntemini yaz",
+      "anahtar": [
+        "okey salonu",
+        "oyun salonu",
+        "kahvehane"
+      ],
+      "alt_text": "Koyu zeminde kehribar renkli rakamlarla 'Masa saatini kim tutuyor?' yazısı; arkada okey masası.",
+      "prompt": "Arka plan (gerçek çekim yoksa): 'Moody overhead shot of a Turkish okey table with tiles and racks, tea glasses, dim warm light, smoke-free, documentary style, no faces, no logos.'",
+      "ab": "Hook B (#14 The Callout): 'Okey salonu işletenler, bu video sizin için.' Ölçüt: yorum sayısı ve takipçi olmayan erişim."
+    },
+    {
+      "id": "G08",
+      "sira": 8,
+      "format": "reel",
+      "sabit": 0,
+      "zemin": "kagit",
+      "reel": "R05",
+      "seri": "EKRANDA",
+      "is": "4",
+      "amac": "Ürün gösterimi: mutfak ve yazıcı yönlendirme.",
+      "hedef": "Kafe, kahvaltı salonu, küçük restoran.",
+      "baslik": "Çay ocağa, tost mutfağa",
+      "alt_baslik": "Bir sipariş, iki yazıcı.",
+      "ekran": "Adisyon ekranı, iki yazıcıdan aynı anda çıkan fiş, mutfak ekranı.",
+      "kapak": "Çay ocağa, tost mutfağa",
+      "caption": "Garson tek sipariş giriyor: 2 çay, 1 kaşarlı tost. Çay fişi ocaktan, tost fişi mutfaktan çıkıyor.\n\nVideoda gerçek adisyon yazıcısıyla gösterdim.\n\nTUFAZ'da her kategori kendi yazıcısına ya da mutfak ekranına gider. Kâğıt elden ele dolaşmaz, ocakçı tostu, mutfak çayı beklemez.\n\nKahvaltı salonu ve kafelerde yoğun saatte en çok karışan yer burası.\n\nSenin mutfağında kaç yazıcı var? Yorumlara yaz.\n\n#mutfakekranı #kafeişletmeciliği #kahvaltısalonu #adisyonprogramı",
+      "cta": "Yorumlara yazıcı sayısını yaz",
+      "anahtar": [
+        "mutfak ekranı",
+        "adisyon yazıcısı",
+        "kahvaltı salonu"
+      ],
+      "alt_text": "Bir siparişin iki ayrı termal yazıcıdan aynı anda fiş olarak çıkması; biri çay ocağında, biri mutfakta.",
+      "prompt": "B-roll (gerçek çekim yoksa): 'Two thermal receipt printers printing tickets at the same time, one next to a Turkish tea samovar, one in a small kitchen, realistic, warm light, no logos.'",
+      "ab": "Hook B (#13 Before/After): elden ele dolaşan buruşuk kâğıt → yazıcıdan çıkan fiş. Ölçüt: ortalama izlenme süresi."
+    },
+    {
+      "id": "G09",
+      "sira": 9,
+      "format": "carousel",
+      "sabit": 0,
+      "zemin": "gece",
+      "seri": "YAPIM GÜNLÜĞÜ",
+      "is": "3",
+      "amac": "Patron AI için dürüst beklenti ve gerçek erken erişim listesi.",
+      "hedef": "Teknolojiye açık kafe ve restoran sahibi.",
+      "baslik": "Patron AI'yı yapıyoruz",
+      "alt_baslik": "Yapım günlüğü, 1. bölüm. Henüz bitmedi.",
+      "ekran": "Rapor ekranı (bugün var olan veri). Patron AI arayüzü YOK, gösterilmez.",
+      "slides": [
+        {
+          "t": "kapak",
+          "h": "Patron AI'yı yapıyoruz",
+          "b": "Yapım günlüğü, 1. bölüm. Henüz bitmedi."
+        },
+        {
+          "t": "baglam",
+          "h": "Patron 40 rapor istemiyor.",
+          "b": "Sabah telefonu açınca tek cümle görmek istiyor."
+        },
+        {
+          "t": "icerik",
+          "h": "Hedeflediğimiz cümle",
+          "b": "Örnek: Dün tost satışı geçen salıya göre %20 düştü. Kaşar 2 günlük kaldı.",
+          "fis": [
+            [
+              "ÖRNEK MESAJ",
+              ""
+            ],
+            [
+              "Tost, dün",
+              "-%20"
+            ],
+            [
+              "Kaşar stoğu",
+              "2 gün"
+            ]
+          ]
+        },
+        {
+          "t": "icerik",
+          "h": "Neden zor",
+          "b": "Doğru cümle için satış, maliyet, stok ve saat verisi birlikte lazım. Biri eksikse tavsiye yanlış olur."
+        },
+        {
+          "t": "icerik",
+          "h": "Bugün elimizde ne var",
+          "b": "Ürün başına kâr, saatlik yoğunluk, stok hareketi. Patron AI bu verinin üstüne kuruluyor, henüz yok.",
+          "ui": "rapor"
+        },
+        {
+          "t": "icerik",
+          "h": "Ne yapmayacak",
+          "b": "Senin yerine karar vermeyecek. Fiyat değiştirmeyecek. Sadece söyleyecek."
+        },
+        {
+          "t": "cta",
+          "h": "Sabah ilk neyi soruyorsun?",
+          "b": "Yorumlara ERKEN yaz, yanına sabah sorduğun ilk soruyu ekle. Erken erişim listesine alalım.",
+          "kelime": "ERKEN"
+        }
+      ],
+      "caption": "Patron AI'yı yapıyoruz. Bu, yapım günlüğünün ilk bölümü ve henüz bitmedi.\n\nHedef basit: sabah raporu olarak 40 tablo değil, 1 cümle görmen. Dünkü satış, biten stok, kayan maliyet. Bunu yapmak için önce doğru veri lazım. Bugün TUFAZ'da ürün başına kâr, saatlik yoğunluk ve stok hareketi var; bir restoran yazılımının yapay zekâ kısmı ancak bunun üstüne kurulabilir.\n\nNe yapmayacağını da yazdık: senin yerine karar vermeyecek.\n\nYorumlara ERKEN yaz, yanına sabah sorduğun ilk soruyu ekle. Erken erişim listesine alalım.\n\n#yapayzeka #restoranyazılımı #kafeişletmeciliği",
+      "cta": "Yorumlara ERKEN yaz (erken erişim listesi)",
+      "anahtar": [
+        "yapay zekâ",
+        "restoran yazılımı",
+        "sabah raporu"
+      ],
+      "alt_text": "Lacivert zeminde 'Patron AI'yı yapıyoruz' başlığı ve 'Henüz bitmedi' notu; içeride örnek bir sabah mesajı fişi.",
+      "prompt": "Kullanılmaz: yapay zekâ arayüzü olmayan bir şeyi görselleştirmek yanıltıcı olur.",
+      "ab": "Kapak B: 'Sabah tek cümle. Yapıyoruz.' Ölçüt: ERKEN yorum sayısı."
+    },
+    {
+      "id": "G10",
+      "sira": 10,
+      "format": "reel",
+      "sabit": 0,
+      "zemin": "kagit",
+      "reel": "R06",
+      "seri": "YAPIM GÜNLÜĞÜ",
+      "is": "4",
+      "amac": "Bas-Konuş için talep doğrulama; gerçek garsonlarla sokak araştırması.",
+      "hedef": "Kafe ve çay bahçesi sahibi, garsonlar.",
+      "baslik": "Garsona sesle sipariş?",
+      "alt_baslik": "Yapmadan önce garsonlara sorduk.",
+      "ekran": "Yok. Ankara'da izinli garson röportajları.",
+      "kapak": "Sesle sipariş verir misin?",
+      "caption": "Garson tuşa basıp '7'ye iki çay bir tost' dese, sipariş ekrana düşse ister misin? Yapmadan önce Ankara'da garsonlara sorduk.\n\nBas-Konuş adını verdiğimiz sesli sipariş özelliğini geliştiriyoruz. Henüz yok. Gürültülü salonda çalışır mı, garson utanır mı, patron güvenir mi; önce bunları soruyoruz.\n\nSen garson ya da işletme sahibiysen fikrini yorumlara yaz. Olumsuz cevaplar da işimize yarıyor.\n\n#garson #kafeişletmeciliği #çaybahçesi #restoranyazılımı",
+      "cta": "Yorumlara fikrini yaz",
+      "anahtar": [
+        "garson",
+        "sesli sipariş",
+        "kafe"
+      ],
+      "alt_text": "Ankara'da kafelerde çalışan garsonlara 'sesle sipariş verir misin' diye soruluyor; cevaplar altyazılı.",
+      "prompt": "Kullanılmaz: gerçek röportaj şart. İzin formu olmadan yüz yayınlanmaz.",
+      "ab": "Hook B (#12 The Objection): '“Salon çok gürültülü, çalışmaz.” Belki. Sorduk.' Ölçüt: yorum sayısı."
+    },
+    {
+      "id": "G11",
+      "sira": 11,
+      "format": "carousel",
+      "sabit": 0,
+      "zemin": "gece",
+      "seri": "AÇIK FİYAT",
+      "is": "1",
+      "amac": "Güven ve itiraz karşılama. Rakiplerin çoğunun sakladığı fiyatı yazmak, uygun olmadığımız işletmeyi de söylemek.",
+      "hedef": "Karar aşamasındaki tüm segmentler.",
+      "baslik": "Fiyatımızı yazıyoruz",
+      "alt_baslik": "İçinde ne var, ne yok, kime uygun değiliz.",
+      "ekran": "Yok.",
+      "slides": [
+        {
+          "t": "kapak",
+          "h": "Fiyatımızı yazıyoruz",
+          "b": "Ayda {{fiyat}} TL. İçinde ne var, ne yok."
+        },
+        {
+          "t": "baglam",
+          "h": "Fiyat için telefon numarası vermen gerekmiyor.",
+          "b": "Program arayan çoğu patron fiyatı öğrenmek için önce aranmayı kabul ediyor. Bizde öyle değil."
+        },
+        {
+          "t": "icerik",
+          "h": "İçinde olan",
+          "b": "Masa planı, adisyon, QR menü, garson çağır, mutfak ve yazıcı, stok ve fire, rapor, personel yetkileri.",
+          "fis": [
+            [
+              "Masa + adisyon",
+              "✓"
+            ],
+            [
+              "QR menü",
+              "✓"
+            ],
+            [
+              "Mutfak / yazıcı",
+              "✓"
+            ],
+            [
+              "Stok + fire",
+              "✓"
+            ],
+            [
+              "Rapor + CSV",
+              "✓"
+            ]
+          ]
+        },
+        {
+          "t": "icerik",
+          "h": "Henüz olmayan",
+          "b": "e-Fatura, e-Adisyon, Yemeksepeti, Getir ve Trendyol bağlantısı, yazarkasa POS bağlantısı henüz yok, planlıyoruz. Tarih netleşince buraya yazacağız."
+        },
+        {
+          "t": "icerik",
+          "h": "Kurulum",
+          "b": "{{kurulum bedeli veya dahil}}. Menünü biz giriyoruz. {{doğrula}}"
+        },
+        {
+          "t": "icerik",
+          "h": "Taahhüt",
+          "b": "{{aylık / yıllık seçenek}}. Gidersen verin CSV olarak yanında."
+        },
+        {
+          "t": "icerik",
+          "h": "Kime uygun değiliz",
+          "b": "Paket servis cironun yarısından fazlaysa ya da GİB'den e-Adisyon bildirimi aldıysan (e-Adisyon henüz yok), bugün sana uygun değiliz."
+        },
+        {
+          "t": "cta",
+          "h": "Kendi işletmen için hesaplayalım.",
+          "b": "WhatsApp'tan KASA yaz, masa sayını söyle.",
+          "kelime": "KASA"
+        }
+      ],
+      "caption": "Fiyatımız ayda {{fiyat}} TL. Öğrenmek için kimseye telefon numarası vermen gerekmiyor.\n\nİçinde ne olduğunu, ne olmadığını ve kime uygun olmadığımızı da yazdık. e-Fatura, e-Adisyon ve yemek platformu bağlantıları henüz yok, planlıyoruz. Paket servis cironun yarısından fazlaysa bugün sana uygun değiliz.\n\nAdisyon programı seçerken en çok sorulan soru fiyat; cevabını saklamak için bir neden göremiyoruz.\n\nKendi işletmen için hesaplamamızı istersen WhatsApp'tan KASA yaz.\n\n#adisyonprogramı #restoranyazılımı #kafeişletmeciliği",
+      "cta": "WhatsApp'tan KASA yaz",
+      "anahtar": [
+        "adisyon programı",
+        "fiyat"
+      ],
+      "alt_text": "Lacivert zeminde 'Fiyatımızı yazıyoruz' başlığı ve aylık fiyat. İçeride dahil olanlar, henüz olmayanlar ve uygun olmadığımız işletmeler listesi.",
+      "prompt": "Kullanılmaz.",
+      "ab": "Kapak B: 'Kime uygun değiliz?' (merak). Ölçüt: profil ziyareti başına WhatsApp tıklaması. YAYIN KOŞULU: {{fiyat}} kararı verilmeden yayınlanmaz."
+    },
+    {
+      "id": "G12",
+      "sira": 12,
+      "format": "reel",
+      "sabit": 0,
+      "zemin": "kagit",
+      "reel": "R07",
+      "seri": "DEMO",
+      "is": "1, 5",
+      "amac": "Dönüşüm. Demo davetini somutlaştırmak.",
+      "hedef": "Karar aşamasındaki kafe, çay bahçesi, kahvaltı salonu sahibi.",
+      "baslik": "15 dakika, kendi menünle",
+      "alt_baslik": "Demo nasıl oluyor, baştan sona.",
+      "ekran": "Ürün ekleme, masa açma, QR sipariş, rapor; gerçek bir menüyle (izinli).",
+      "kapak": "15 dakika, senin menün",
+      "caption": "Demo dediğimiz şey 15 dakika ve senin menünle oluyor. Videoda baştan sona gösterdim.\n\nÖnce menünün fotoğrafını WhatsApp'tan atıyorsun. Demoda o menü yüklü geliyor: bir masa açıyoruz, QR'dan sipariş veriyoruz, mutfağa düşürüyoruz, hesabı alıyoruz, sonra raporda o siparişin kârına bakıyoruz.\n\nKafe, çay bahçesi ve kahvaltı salonları için. Ankara'daysan yerinde de yapabiliyoruz.\n\nYorumlara KASA yaz, menünü isteyelim.\n\n#adisyonprogramı #kafeişletmeciliği #restoranyazılımı #ankara",
+      "cta": "Yorumlara KASA yaz",
+      "anahtar": [
+        "demo",
+        "kafe",
+        "Ankara"
+      ],
+      "alt_text": "Kâğıt zeminde '15 dakika, senin menün' başlığı. Videoda bir menü fotoğrafının sisteme girilmesi ve bir masanın baştan sona hesabı.",
+      "prompt": "Kullanılmaz: gerçek ekran kaydı.",
+      "ab": "Hook B (#20 Permission): 'Demo için ofise gelmene gerek yok.' Ölçüt: KASA yorumu / erişim."
+    }
+  ]
+}

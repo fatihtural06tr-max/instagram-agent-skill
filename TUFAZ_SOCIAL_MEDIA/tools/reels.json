@@ -1,0 +1,1567 @@
+{
+ "not": "20 tam Reels senaryosu. b = vuruşlar: s konuşma, v kamera/ekran, y ekrandaki yazı (6 kelime altı). Hook formül numaraları skills/ig-reel/hooks.json'dan.",
+ "reels": [
+  {
+   "id": "R01",
+   "g": "G02",
+   "baslik": "Neden bir adisyon programı daha?",
+   "kategori": "Güven / kurucu",
+   "hedef": "Profile ilk gelen herkes",
+   "durum": "Yalnızca kurucu konuşuyor; ürün iddiası yok",
+   "hooks": [
+    [
+     22,
+     "Onlarca adisyon programı var.",
+     "BİR PROGRAM DAHA?"
+    ],
+    [
+     22,
+     "Piyasada onlarca adisyon programı var. Biz bir tane daha yaptık.",
+     "BİR PROGRAM DAHA?"
+    ],
+    [
+     12,
+     "\"Bir adisyon programı daha mı?\" Evet. Nedeni şu.",
+     "NEDEN BİR TANE DAHA"
+    ]
+   ],
+   "b": [
+    [
+     "Onlarca adisyon programı var.",
+     "Kurucu, kafe tezgâhının önünde, göğüs planı, telefon dikey",
+     "BİR PROGRAM DAHA?"
+    ],
+    [
+     "Biz bir tane daha yaptık.",
+     "Kurucu hafifçe gülümsüyor, yakın plan",
+     "BİR TANE DAHA"
+    ],
+    [
+     "Çünkü kafe sahipleri bize hep aynı iki şeyi söyledi.",
+     "Yakın plan, el iki parmak gösteriyor",
+     "2 ŞEY"
+    ],
+    [
+     "Birincisi: akşam kasa tutmuyor, nedenini gösteren yok.",
+     "Kasada sayılan bozuk paralar, üstten çekim",
+     "KASA TUTMUYOR"
+    ],
+    [
+     "İkincisi: bir sorun olunca telefonu açan yok.",
+     "Masada çalan, açılmayan telefon",
+     "TELEFONU AÇAN YOK"
+    ],
+    [
+     "TUFAZ'ı Ankara'da bu iki derdi çözmek için yapıyoruz.",
+     "Kurucu yürürken, arka planda sokak",
+     "ANKARA"
+    ],
+    [
+     "Fiyatımızı yazıyoruz, demoyu da ben yapıyorum.",
+     "Kurucu tablet tutuyor, ekranda masa planı",
+     "DEMOYU BEN YAPIYORUM"
+    ],
+    [
+     "Sen en çok neye kızıyorsun?",
+     "Kurucu kameraya, sakin",
+     "NEYE KIZIYORSUN?"
+    ],
+    [
+     "Yorumlara yaz, her birine ben cevap vereceğim.",
+     "Kurucu kameraya, sakin (açı değişir)",
+     "NEYE KIZIYORSUN?"
+    ],
+    [
+     "Bu yüzden bir adisyon programı daha.",
+     "Başa dönen kadraj, döngü",
+     "BİR PROGRAM DAHA?"
+    ]
+   ],
+   "muzik": "Müzik yok veya Meta Ses Koleksiyonu'ndan çok alçak akustik altlık. Ortam sesi: kafe uğultusu.",
+   "kapak": "Neden bir program daha?",
+   "cta": "Yorumlara en çok neye kızdığını yaz",
+   "sure": 30,
+   "reklam": "Yüksek. Yeniden hedefleme (profil ziyaretçisi) reklamı olarak kullanılır; güven boşluğunu kapatır."
+  },
+  {
+   "id": "R02",
+   "g": "G03",
+   "baslik": "Kasa neden tutmuyor?",
+   "kategori": "Kâr kayıpları",
+   "hedef": "Kafe ve kahvaltı salonu sahibi",
+   "durum": "Eğitim; TUFAZ'da var olan kayıtlar: iptal nedeni, fire, ödeme tipi (PİLOT)",
+   "hooks": [
+    [
+     1,
+     "Kasada 340 lira eksik.",
+     "₺340 EKSİK"
+    ],
+    [
+     1,
+     "Kasada 340 lira eksik. Kimse almadım diyor. Büyük ihtimalle doğru söylüyorlar.",
+     "₺340 EKSİK"
+    ],
+    [
+     3,
+     "Kasa kapanışında kimsenin söylemediği şey: açığın çoğu hırsızlık değil.",
+     "HIRSIZLIK DEĞİL"
+    ]
+   ],
+   "b": [
+    [
+     "Kasada 340 lira eksik.",
+     "Kapanışta tezgâh, para sayan eller, 0. karede yazı",
+     "₺340 EKSİK"
+    ],
+    [
+     "Kimse almadım diyor. Büyük ihtimalle doğru söylüyorlar.",
+     "Ekip yüzleri, bulanık arka plan",
+     "KİMSE ALMADI"
+    ],
+    [
+     "Açığın çoğu hırsızlık değil, kayıtsızlık. 4 yerden çıkıyor.",
+     "Kurucu kameraya",
+     "4 YER"
+    ],
+    [
+     "Bir: müdavime ikram çay. Yazılmadı.",
+     "Çay bardağı masaya konuyor",
+     "1 · İKRAM"
+    ],
+    [
+     "İki: yanan tost çöpe gitti. Fire yazılmadı.",
+     "Tost çöpe atılıyor",
+     "2 · FİRE"
+    ],
+    [
+     "Üç: kartla ödendi, nakit yazıldı.",
+     "Kart okuyucu ve nakit yan yana",
+     "3 · ÖDEME TİPİ"
+    ],
+    [
+     "Dört: 7 numara ödemeden kalktı, yoğunlukta kimse görmedi.",
+     "Boş masa, üstünde fincanlar",
+     "4 · ÖDENMEYEN MASA"
+    ],
+    [
+     "Bu dördünü ortağına gönder, bu akşam kapanışta birlikte bakın.",
+     "Kurucu telefonu uzatıyor",
+     "ORTAĞINA GÖNDER"
+    ],
+    [
+     "Belki o 340 lira bulunur.",
+     "Para sayan eller, döngü",
+     "₺340"
+    ]
+   ],
+   "muzik": "Ses Koleksiyonu'ndan gergin, düşük tempolu altlık. SFX: yazarkasa fiş sesi her maddede.",
+   "kapak": "Kasa neden tutmuyor?",
+   "cta": "Ortağına / kasiyerine gönder",
+   "sure": 32,
+   "reklam": "Çok yüksek. Ankara soğuk kitle reklamının ana kreatifi (ThruPlay veya Mesaj hedefi)."
+  },
+  {
+   "id": "R03",
+   "g": "G05",
+   "baslik": "El kaldırmaya son",
+   "kategori": "Ürün ekran kaydı",
+   "hedef": "Kafe, çay bahçesi, kahvaltı salonu",
+   "durum": "QR menü, garson çağır, hesap iste: PİLOT (prototipte çalışıyor)",
+   "hooks": [
+    [
+     18,
+     "Müşteri Hesap İste'ye basıyor.",
+     "HESAP İSTE"
+    ],
+    [
+     18,
+     "Müşteri parmağıyla 'Hesap İste'ye basıyor. Kasada şu oluyor.",
+     "HESAP İSTE"
+    ],
+    [
+     13,
+     "El kaldıran müşteri, görmeyen garson. Bir de bu var.",
+     "ESKİSİ / YENİSİ"
+    ]
+   ],
+   "b": [
+    [
+     "Müşteri Hesap İste'ye basıyor.",
+     "Telefon ekranına yakın plan, parmak butona basıyor",
+     "HESAP İSTE"
+    ],
+    [
+     "Kasada şu oluyor.",
+     "Kasaya hızlı geçiş",
+     "KASADA"
+    ],
+    [
+     "Masa 4'ün rengi değişti. Garson nereye gideceğini biliyor.",
+     "Kasa ekranında masa planı, Masa 4 vurgulu",
+     "MASA 4"
+    ],
+    [
+     "Müşteri masadaki QR'ı okutup menüyü açıyor.",
+     "Masadaki QR standı, telefon kamerası",
+     "QR OKUT"
+    ],
+    [
+     "Garson çağırabiliyor, hesap isteyebiliyor, isterse sipariş veriyor.",
+     "Telefonda üç buton sırayla",
+     "3 BUTON"
+    ],
+    [
+     "Masası çok, garsonu az olan işletmeler için yaptık.",
+     "Çay bahçesi geniş plan, 40 masa",
+     "40 MASA, 3 GARSON"
+    ],
+    [
+     "Çay bahçesi, kahvaltı salonu.",
+     "Çay bahçesi geniş plan, 40 masa (açı değişir)",
+     "40 MASA, 3 GARSON"
+    ],
+    [
+     "Kendi masalarında denemek istersen yorumlara KASA yaz.",
+     "Kurucu kameraya",
+     "YORUMA: KASA"
+    ],
+    [
+     "Bir daha kimse hesap için el kaldırmasın.",
+     "Telefon, Hesap İste butonu, döngü",
+     "HESAP İSTE"
+    ]
+   ],
+   "muzik": "Ses Koleksiyonu'ndan hafif, pozitif ritim. SFX: buton dokunuşu, kasa bildirimi.",
+   "kapak": "El kaldırmaya son",
+   "cta": "Yorumlara KASA yaz",
+   "sure": 26,
+   "reklam": "Yüksek. Çay bahçesi sezon öncesi (Mart-Nisan) reklamı. Koşul: gerçek TUFAZ markalı ekran."
+  },
+  {
+   "id": "R04",
+   "g": "G07",
+   "baslik": "Masa saatini kim tutuyor?",
+   "kategori": "Eğlence işletmeleri",
+   "hedef": "Okey / oyun salonu, kahvehane",
+   "durum": "TUFAZ Play GELİŞTİRMEDE; video araştırma amaçlı",
+   "hooks": [
+    [
+     14,
+     "Gece 2. Kapanış. Hesap tutmuyor.",
+     "GECE 02:00"
+    ],
+    [
+     14,
+     "Okey salonu işletenler, bu video sizin için.",
+     "OKEY SALONU"
+    ],
+    [
+     16,
+     "\"7 numara kaç saattir oynuyor?\" Kapanışta bunu kim hatırlıyor?",
+     "7 NUMARA KAÇ SAAT?"
+    ]
+   ],
+   "b": [
+    [
+     "Gece 2. Kapanış. Hesap tutmuyor.",
+     "LED saat 02:00, okey masası üstten, düşük ışık",
+     "GECE 02:00"
+    ],
+    [
+     "3 çay, 2 saat oyun, 1 tost.",
+     "Masadaki çay bardakları ve taşlar",
+     "3 ÇAY · 2 SAAT · 1 TOST"
+    ],
+    [
+     "Okey salonu işletenlere sormak istiyorum.",
+     "Kurucu salonun köşesinde, kameraya",
+     "OKEY SALONU"
+    ],
+    [
+     "Masa saatini nasıl tutuyorsun?",
+     "Defter, kalem, duvar saati sırayla",
+     "DEFTER? KAFA? PROGRAM?"
+    ],
+    [
+     "Defter mi, kafadan mı, program mı?",
+     "Defter, kalem, duvar saati sırayla (açı değişir)",
+     "DEFTER? KAFA? PROGRAM?"
+    ],
+    [
+     "Oyun ücreti ile içecek hesabı akşam birbirine karışıyor mu?",
+     "Masada çay bardakları ve taşlar",
+     "KARIŞIYOR MU?"
+    ],
+    [
+     "Bu segment için TUFAZ Play'i geliştiriyoruz.",
+     "Kurucu, dürüst ve sakin",
+     "HENÜZ YOK · SORUYORUZ"
+    ],
+    [
+     "Henüz yok, önce soruyoruz.",
+     "Kurucu, dürüst ve sakin (açı değişir)",
+     "HENÜZ YOK · SORUYORUZ"
+    ],
+    [
+     "Yorumlara nasıl tuttuğunu yaz.",
+     "Kurucu kameraya",
+     "YORUMA YAZ"
+    ],
+    [
+     "En çok gelen yönteme göre tasarlayacağız.",
+     "Kurucu kameraya (açı değişir)",
+     "YORUMA YAZ"
+    ],
+    [
+     "Çünkü gece 2'de hesap tutmalı.",
+     "LED saat 02:00, döngü",
+     "02:00"
+    ]
+   ],
+   "muzik": "Gece havası, düşük bas; Ses Koleksiyonu. SFX: taş sesi.",
+   "kapak": "Masa saatini kim tutuyor?",
+   "cta": "Yorumlara yöntemini yaz",
+   "sure": 28,
+   "reklam": "Orta. Anket reklamı olarak (Etkileşim hedefi) segment büyüklüğünü ölçmek için düşük bütçeyle."
+  },
+  {
+   "id": "R05",
+   "g": "G08",
+   "baslik": "Çay ocağa, tost mutfağa",
+   "kategori": "Sipariş karmaşası",
+   "hedef": "Kafe, kahvaltı salonu, küçük restoran",
+   "durum": "Kategoriye göre yazıcı yönlendirme ve KDS: PİLOT. Fiziksel yazıcı testi şart",
+   "hooks": [
+    [
+     13,
+     "Elden ele dolaşan sipariş kâğıdı. Bir de bu.",
+     "ESKİSİ / YENİSİ"
+    ],
+    [
+     18,
+     "Tek sipariş, iki yazıcı. İzle.",
+     "1 SİPARİŞ · 2 YAZICI"
+    ],
+    [
+     2,
+     "Siparişi mutfağa elle taşımayı bırak.",
+     "ELLE TAŞIMA"
+    ]
+   ],
+   "b": [
+    [
+     "Tek sipariş, iki yazıcı. İzle.",
+     "Tablet, parmak siparişi gönderiyor",
+     "1 SİPARİŞ · 2 YAZICI"
+    ],
+    [
+     "İki çay, bir kaşarlı tost.",
+     "Ekranda ürünler sepete ekleniyor",
+     "2 ÇAY · 1 TOST"
+    ],
+    [
+     "Çay fişi ocaktan çıkıyor.",
+     "Çay ocağının yanındaki yazıcıdan fiş",
+     "ÇAY → OCAK"
+    ],
+    [
+     "Tost fişi mutfaktan.",
+     "Mutfaktaki yazıcıdan fiş",
+     "TOST → MUTFAK"
+    ],
+    [
+     "Kâğıt elden ele dolaşmıyor. Ocakçı tostu, mutfak çayı beklemiyor.",
+     "Buruşuk kâğıt çöpe, kesme",
+     "ELDEN ELE YOK"
+    ],
+    [
+     "Her kategori kendi yazıcısına ya da mutfak ekranına gidiyor.",
+     "Ayarlar ekranında kategori-yazıcı eşleşmesi",
+     "KATEGORİ → YAZICI"
+    ],
+    [
+     "Senin mutfağında kaç yazıcı var? Yorumlara yaz.",
+     "Kurucu kameraya",
+     "KAÇ YAZICI?"
+    ],
+    [
+     "Bir sipariş, iki yazıcı.",
+     "İki fiş yan yana, döngü",
+     "1 · 2"
+    ]
+   ],
+   "muzik": "Ritmik, mutfak temposunda; Ses Koleksiyonu. SFX: termal yazıcı sesi (gerçek kayıt).",
+   "kapak": "Çay ocağa, tost mutfağa",
+   "cta": "Yorumlara yazıcı sayısını yaz",
+   "sure": 25,
+   "reklam": "Yüksek. Kahvaltı salonu ve kafe hedefli; ürün gösterimi olduğu için yeniden hedeflemede güçlü."
+  },
+  {
+   "id": "R06",
+   "g": "G10",
+   "baslik": "Garsona sesle sipariş?",
+   "kategori": "Sesli sipariş (yapım günlüğü)",
+   "hedef": "Kafe, çay bahçesi sahibi; garsonlar",
+   "durum": "Bas-Konuş GELİŞTİRMEDE. Video gerçek röportaj; izin formu şart",
+   "hooks": [
+    [
+     12,
+     "Garsona sorduk: sesle sipariş ister misin?",
+     "İSTER MİSİN?"
+    ],
+    [
+     12,
+     "\"Salon çok gürültülü, sesle sipariş çalışmaz.\" Belki. Garsonlara sorduk.",
+     "ÇALIŞMAZ MI?"
+    ],
+    [
+     16,
+     "Garsona sorduk: tuşa basıp '7'ye iki çay' desen, ekrana düşse ister misin?",
+     "İSTER MİSİN?"
+    ]
+   ],
+   "b": [
+    [
+     "Garsona sorduk: sesle sipariş ister misin?",
+     "Mikrofon uzatılmış, garson sırtı dönük ya da izinli yüz",
+     "İSTER MİSİN?"
+    ],
+    [
+     "Tuşa basıp yediye iki çay desen, ekrana düşse?",
+     "Garsonun eli, telefonda tuşa basma taklidi",
+     "7'YE 2 ÇAY"
+    ],
+    [
+     "{{garson 1 cevabı, birebir}}",
+     "Garson 1 röportaj",
+     "{{kısa alıntı}}"
+    ],
+    [
+     "{{garson 2 cevabı, birebir}}",
+     "Garson 2 röportaj",
+     "{{kısa alıntı}}"
+    ],
+    [
+     "{{olumsuz bir cevap da konur}}",
+     "Garson 3",
+     "{{kısa alıntı}}"
+    ],
+    [
+     "Bas-Konuş'u geliştiriyoruz.",
+     "Kurucu, kafe gürültüsünün ortasında",
+     "HENÜZ YOK"
+    ],
+    [
+     "Henüz yok.",
+     "Kurucu, kafe gürültüsünün ortasında (açı değişir)",
+     "HENÜZ YOK"
+    ],
+    [
+     "Gürültüde çalışır mı, garson utanır mı, önce bunu soruyoruz.",
+     "Kurucu, kafe gürültüsünün ortasında (açı değişir) (açı değişir)",
+     "ÖNCE SORUYORUZ"
+    ],
+    [
+     "Sen garson ya da işletme sahibiysen fikrini yorumlara yaz.",
+     "Kurucu kameraya",
+     "FİKRİN?"
+    ],
+    [
+     "Olumsuz cevaplar da işimize yarıyor.",
+     "Kurucu kameraya (açı değişir)",
+     "FİKRİN?"
+    ],
+    [
+     "Sesle sipariş, ister misin?",
+     "İlk kadraj, döngü",
+     "İSTER MİSİN?"
+    ]
+   ],
+   "muzik": "Müzik yok; gerçek kafe sesi bilinçli bırakılır (gürültü konunun parçası).",
+   "kapak": "Sesle sipariş verir misin?",
+   "cta": "Yorumlara fikrini yaz",
+   "sure": 35,
+   "reklam": "Düşük. Organik kalır; ürün yokken reklam verilmez."
+  },
+  {
+   "id": "R07",
+   "g": "G12",
+   "baslik": "15 dakika, kendi menünle",
+   "kategori": "Satış odaklı",
+   "hedef": "Karar aşamasındaki sahip",
+   "durum": "Ürün ekleme, masa, QR sipariş, rapor: PİLOT",
+   "hooks": [
+    [
+     20,
+     "15 dakika, senin menün.",
+     "15 DAKİKA"
+    ],
+    [
+     20,
+     "Demo için ofise gelmene gerek yok. 15 dakika, senin menün.",
+     "15 DAKİKA"
+    ],
+    [
+     5,
+     "Bir menüyü sisteme girmek bize 10 dakika sürüyor. Sonrası 5 dakika.",
+     "10 + 5 DK"
+    ]
+   ],
+   "b": [
+    [
+     "15 dakika, senin menün.",
+     "Telefonda WhatsApp, menü fotoğrafı gönderiliyor",
+     "15 DAKİKA"
+    ],
+    [
+     "Demo için ofise gelmene gerek yok.",
+     "Kurucu kafede, rahat",
+     "OFİSE GELME"
+    ],
+    [
+     "Önce menünün fotoğrafını WhatsApp'tan atıyorsun.",
+     "Menü fotoğrafı yakın plan",
+     "1 · MENÜ FOTOĞRAFI"
+    ],
+    [
+     "Biz o menüyü yüklüyoruz.",
+     "Ürün ekranında ürünler beliriyor",
+     "2 · SENİN FİYATIN"
+    ],
+    [
+     "Senin latten, senin tostun, senin fiyatın.",
+     "Ürün ekranında ürünler beliriyor (açı değişir)",
+     "2 · SENİN FİYATIN"
+    ],
+    [
+     "Bir masa açıyoruz, QR'dan sipariş veriyoruz, mutfağa düşürüyoruz.",
+     "Masa planı, QR, mutfak ekranı hızlı kesme",
+     "3 · MASA · QR · MUTFAK"
+    ],
+    [
+     "Hesabı alıyoruz, sonra raporda o 3 siparişin kârına bakıyoruz.",
+     "Rapor ekranında kâr satırı",
+     "4 · KÂR"
+    ],
+    [
+     "Ankara'daysan yerinde de yapıyoruz.",
+     "Kurucu kafeye giriyor",
+     "ANKARA'DA YERİNDE"
+    ],
+    [
+     "Yorumlara KASA yaz, menünü isteyelim.",
+     "Kurucu kameraya",
+     "YORUMA: KASA"
+    ],
+    [
+     "15 dakika. Senin menün.",
+     "Menü fotoğrafı, döngü",
+     "15 DAKİKA"
+    ]
+   ],
+   "muzik": "Ses Koleksiyonu'ndan orta tempolu, temiz altlık.",
+   "kapak": "15 dakika, senin menün",
+   "cta": "Yorumlara KASA yaz",
+   "sure": 30,
+   "reklam": "Çok yüksek. Sıcak kitle (video izleyen, profil ziyaretçisi) için WhatsApp'a tıklama reklamı."
+  },
+  {
+   "id": "R08",
+   "baslik": "Ödemeden kalkan masa",
+   "kategori": "Kâr kayıpları",
+   "hedef": "Kahvaltı salonu, kafe",
+   "durum": "Masa planı ve 'Hesap Bekliyor' durumu: PİLOT",
+   "hooks": [
+    [
+     21,
+     "Ve kalktıklarında masada sadece 4 fincan vardı.",
+     "SADECE FİNCAN"
+    ],
+    [
+     21,
+     "...ve kalktıklarında masada sadece fincanlar vardı.",
+     "MASADA SADECE FİNCAN"
+    ],
+    [
+     1,
+     "Pazar sabahı bir masa ödemeden kalktı. 680 lira.",
+     "₺680"
+    ]
+   ],
+   "b": [
+    [
+     "Ve kalktıklarında masada sadece 4 fincan vardı.",
+     "Boş masa, fincanlar, 0. karede yazı",
+     "SADECE FİNCAN"
+    ],
+    [
+     "Pazar sabahı, 30 masa dolu.",
+     "Kalabalık kahvaltı salonu, hızlı geçiş",
+     "30 MASA"
+    ],
+    [
+     "Kim ödedi, kim ödemedi, akşam kasadan öğreniyorsun.",
+     "Kalabalık kahvaltı salonu, hızlı geçiş (açı değişir)",
+     "30 MASA"
+    ],
+    [
+     "Masa planında her masanın bir rengi var.",
+     "Masa planı ekranı",
+     "RENK = DURUM"
+    ],
+    [
+     "Boş, dolu, hesap bekliyor.",
+     "Masa renkleri tek tek vurgulu",
+     "ÖDENENE KADAR"
+    ],
+    [
+     "Ödenmeyen masa ödenene kadar rengini değiştirmiyor.",
+     "Masa renkleri tek tek vurgulu (açı değişir)",
+     "ÖDENENE KADAR"
+    ],
+    [
+     "Garson 30 masaya değil, tek ekrana bakıyor.",
+     "Garson elinde tablet",
+     "EKRANA BAK"
+    ],
+    [
+     "Hafta sonu yoğunsa bu videoyu müdürüne gönder.",
+     "Kurucu kameraya",
+     "MÜDÜRÜNE GÖNDER"
+    ],
+    [
+     "Bir dahaki sefere masada sadece fincan kalmasın.",
+     "Boş masa, döngü",
+     "SADECE FİNCAN"
+    ]
+   ],
+   "muzik": "Ses Koleksiyonu, gerilimli giriş, sakin çözüm.",
+   "kapak": "Ödemeden kalktılar",
+   "cta": "Müdürüne gönder",
+   "sure": 27,
+   "reklam": "Yüksek. Kahvaltı salonu hedefli hafta sonu öncesi (perşembe-cuma) reklam."
+  },
+  {
+   "id": "R09",
+   "baslik": "\"Defter yeter.\"",
+   "kategori": "Rakiplerden farklılaşma / itiraz",
+   "hedef": "Çay bahçesi, küçük kafe (programsız)",
+   "durum": "Genel; ürün iddiası yok",
+   "hooks": [
+    [
+     12,
+     "Defter yeter. Bir şartla.",
+     "DEFTER YETER"
+    ],
+    [
+     12,
+     "\"Bize program lazım değil, defter yeter.\" Yeter. Bir şartla.",
+     "DEFTER YETER"
+    ],
+    [
+     22,
+     "Defter kötü değil. Yetersiz.",
+     "KÖTÜ DEĞİL"
+    ]
+   ],
+   "b": [
+    [
+     "Defter yeter. Bir şartla.",
+     "Eski bir adisyon defteri açılıyor, el yazısı",
+     "DEFTER YETER"
+    ],
+    [
+     "Bize program lazım değil diyorsun. Haklı olabilirsin.",
+     "Çay bahçesi sahibi defteri kapatıyor",
+     "PROGRAM LAZIM DEĞİL"
+    ],
+    [
+     "Defter, yazılanı tutar. Yazılmayanı tutamaz.",
+     "Deftere yazılan satırlar",
+     "YAZILMAYANI TUTAMAZ"
+    ],
+    [
+     "İkram, fire, ödemeden kalkan masa.",
+     "Yoğun servis, dolu tepsiler",
+     "ELİ BOŞ DEĞİL"
+    ],
+    [
+     "Deftere girmez çünkü o an kimsenin eli boş değil.",
+     "Yoğun servis, dolu tepsiler (açı değişir)",
+     "ELİ BOŞ DEĞİL"
+    ],
+    [
+     "Bugün kaç çay sattın? Tahminen değil, tam olarak.",
+     "Çay ocağı, sayılmayan bardaklar",
+     "TAM OLARAK?"
+    ],
+    [
+     "Biliyorsan defterin yeter. Bilmiyorsan, o fark her gün gidiyor.",
+     "Kurucu kameraya, saygılı ton",
+     "FARK GİDİYOR"
+    ],
+    [
+     "Bu videoyu deftere güvenen birine gönder.",
+     "Kurucu gülümsüyor",
+     "GÖNDER"
+    ],
+    [
+     "Defter yeter. Bildiğin sürece.",
+     "Defter kapanıyor, döngü",
+     "DEFTER YETER?"
+    ]
+   ],
+   "muzik": "Eski plak hissi veren akustik; Ses Koleksiyonu.",
+   "kapak": "Defter yeter mi?",
+   "cta": "Deftere güvenen birine gönder",
+   "sure": 28,
+   "reklam": "Yüksek. Çay bahçesi sahibinin genç kuşağına (25-40) hedefli."
+  },
+  {
+   "id": "R10",
+   "baslik": "En çok satan, en az kazandıran",
+   "kategori": "Eğitim / rapor",
+   "hedef": "Kafe sahibi",
+   "durum": "Ürün başına kâr (maliyet alanı): PİLOT. Rakamlar örnek menüden",
+   "hooks": [
+    [
+     22,
+     "Türk kahvesi 45 lira. Sana kalan 20.",
+     "₺45'TEN ₺20"
+    ],
+    [
+     22,
+     "En çok sattığın ürün, en az kazandırdığın ürün olabilir.",
+     "EN ÇOK SATAN ≠ KÂR"
+    ],
+    [
+     1,
+     "Örnek menüde bir Türk kahvesinin 45 lirasından 20'si kalıyor. Seninkinden kaç kalıyor?",
+     "₺45'TEN ₺20"
+    ]
+   ],
+   "b": [
+    [
+     "Türk kahvesi 45 lira. Sana kalan 20.",
+     "Fiş kartı: 45 eksi 25",
+     "₺45'TEN ₺20"
+    ],
+    [
+     "Örnek bir menüden.",
+     "Rapor ekranı, ürün listesi",
+     "ÇOK SATAN ≠ KÂR"
+    ],
+    [
+     "En çok satan ürün, en çok kazandıran olmayabilir.",
+     "Rapor ekranı, ürün listesi (açı değişir)",
+     "ÇOK SATAN ≠ KÂR"
+    ],
+    [
+     "{{ikinci örnek ürün: fiyat, maliyet, kâr; gerçek menüden}}",
+     "Fiş kartı",
+     "{{rakam}}"
+    ],
+    [
+     "Ciroya bakınca ikisi de iyi görünüyor.",
+     "İki satır yan yana",
+     "CİRO ≠ KÂR"
+    ],
+    [
+     "Kâra bakınca biri seni taşıyor.",
+     "İki satır yan yana (açı değişir)",
+     "CİRO ≠ KÂR"
+    ],
+    [
+     "TUFAZ'da her ürünün maliyetini bir kez giriyorsun,",
+     "Ürün düzenleme, maliyet alanı",
+     "MALİYET BİR KEZ"
+    ],
+    [
+     "raporda satış başına kâr çıkıyor.",
+     "Ürün düzenleme, maliyet alanı (açı değişir)",
+     "MALİYET BİR KEZ"
+    ],
+    [
+     "Menündeki en kârlı üç ürün hangisi?",
+     "Kurucu kameraya",
+     "KAYDET"
+    ],
+    [
+     "Bilmiyorsan bu videoyu kaydet.",
+     "Kurucu kameraya (açı değişir)",
+     "KAYDET"
+    ],
+    [
+     "Türk kahvesi 45, kalan 20. Seninki kaç?",
+     "Fiş kartı, döngü",
+     "₺45 · ₺20 · SEN?"
+    ]
+   ],
+   "muzik": "Sakin, düşünceli; Ses Koleksiyonu.",
+   "kapak": "Çok satan ≠ kâr",
+   "cta": "Kaydet",
+   "sure": 32,
+   "reklam": "Orta-yüksek. Rakamlar gerçek bir pilot menüden geldiğinde güçlenir."
+  },
+  {
+   "id": "R11",
+   "baslik": "Hangi saat dolu?",
+   "kategori": "Restoran yönetimi ipucu",
+   "hedef": "Kafe, kahvaltı salonu",
+   "durum": "Saatlik yoğunluk raporu: PİLOT",
+   "hooks": [
+    [
+     10,
+     "Salı öğleden sonra 2 garson boştu.",
+     "SALI BOŞ · CMT EKSİK"
+    ],
+    [
+     10,
+     "Personel vardiyasını tahminle kuruyorsan, bu 20 saniye sana göre.",
+     "VARDİYA TAHMİN"
+    ],
+    [
+     1,
+     "Salı öğleden sonra 2 garson boş bekliyordu. Cumartesi 2 garson eksikti.",
+     "SALI BOŞ · CMT EKSİK"
+    ]
+   ],
+   "b": [
+    [
+     "Salı öğleden sonra 2 garson boştu.",
+     "Boş kafe / dolu kafe ikili ekran",
+     "SALI BOŞ · CMT EKSİK"
+    ],
+    [
+     "Cumartesi 2 garson eksikti.",
+     "Dolu kafe, koşturan garson",
+     "CUMARTESİ EKSİK"
+    ],
+    [
+     "Vardiyayı tahminle kuruyorsan bu normal.",
+     "Kurucu kameraya",
+     "TAHMİN"
+    ],
+    [
+     "Raporda saatlik yoğunluk grafiği var.",
+     "Saatlik yoğunluk grafiği, saat 8-23",
+     "SAAT SAAT"
+    ],
+    [
+     "Hangi saatte kaç sipariş geldiği.",
+     "Saatlik yoğunluk grafiği, saat 8-23 (açı değişir)",
+     "SAAT SAAT"
+    ],
+    [
+     "Dört haftalık grafiğe bakınca vardiya kendiliğinden çıkıyor.",
+     "Grafiğe çizilen vardiya blokları",
+     "4 HAFTA"
+    ],
+    [
+     "Boş saatte bir kişi az,",
+     "İki takvim bloğu",
+     "−1 · +1"
+    ],
+    [
+     "dolu saatte bir kişi fazla.",
+     "İki takvim bloğu (açı değişir)",
+     "−1 · +1"
+    ],
+    [
+     "Vardiyayı sen mi kuruyorsun, müdürün mü? Ona gönder.",
+     "Kurucu kameraya",
+     "MÜDÜRE GÖNDER"
+    ],
+    [
+     "Salı boş, cumartesi eksik. Artık değil.",
+     "İkili ekran, döngü",
+     "SALI · CMT"
+    ]
+   ],
+   "muzik": "Ses Koleksiyonu, saat tıkırtısı ritmi.",
+   "kapak": "Hangi saat dolu?",
+   "cta": "Müdürüne gönder",
+   "sure": 27,
+   "reklam": "Orta. Eğitim reklamı olarak yeniden hedeflemede."
+  },
+  {
+   "id": "R12",
+   "baslik": "Eski fiyat",
+   "kategori": "Kâr kayıpları",
+   "hedef": "Kafe, pastane",
+   "durum": "QR menü ve ürün fiyatı tek yerden: PİLOT",
+   "hooks": [
+    [
+     1,
+     "Menüde 65, kasada 55.",
+     "MENÜ 65 · KASA 55"
+    ],
+    [
+     1,
+     "Menüde 65, kasada 55. Ayda 300 latte. Hesabı sen yap.",
+     "MENÜ 65 · KASA 55"
+    ],
+    [
+     3,
+     "Zam yapınca kimsenin kontrol etmediği bir yer var.",
+     "ZAMDAN SONRA"
+    ]
+   ],
+   "b": [
+    [
+     "Menüde 65, kasada 55.",
+     "Basılı menü ve kasa ekranı yan yana",
+     "MENÜ 65 · KASA 55"
+    ],
+    [
+     "Ayda 300 latte. Hesabı sen yap.",
+     "Hesap makinesi",
+     "300 LATTE"
+    ],
+    [
+     "Zam yapınca menüyü bastırıyorsun. Kasadaki fiyat çoğu zaman unutuluyor.",
+     "Matbaa poşeti, yeni menüler",
+     "KASA UNUTULUYOR"
+    ],
+    [
+     "300 çarpı 10. Ayda 3000 lira, kimse fark etmeden.",
+     "Hesap makinesi",
+     "₺3.000 / AY"
+    ],
+    [
+     "QR menü ve kasa aynı fiyatı kullanıyor.",
+     "Ürün fiyatı düzenleniyor, QR menüde anında",
+     "TEK YERDE"
+    ],
+    [
+     "Bir yerde değiştiriyorsun, ikisi birden değişiyor.",
+     "Ürün fiyatı düzenleniyor, QR menüde anında (açı değişir)",
+     "TEK YERDE"
+    ],
+    [
+     "Menü bastırma derdi de bitiyor.",
+     "Matbaa poşeti çöpe",
+     "BASKI YOK"
+    ],
+    [
+     "Son zamdan sonra kasadaki fiyatlara baktın mı?",
+     "Kurucu kameraya",
+     "BUGÜN BAK"
+    ],
+    [
+     "Bugün bak, sonra bu videoyu kaydet.",
+     "Kurucu kameraya (açı değişir)",
+     "BUGÜN BAK"
+    ],
+    [
+     "Menüde 65, kasada 65.",
+     "Yan yana, döngü",
+     "65 · 65"
+    ]
+   ],
+   "muzik": "Ses Koleksiyonu, hızlı. SFX: hesap makinesi.",
+   "kapak": "Menüde 65, kasada 55",
+   "cta": "Kaydet",
+   "sure": 26,
+   "reklam": "Yüksek. Zam dönemlerinde (enflasyon gündemi) güçlü. Rakamlar örnek; 'örnek' notu açıklamada."
+  },
+  {
+   "id": "R13",
+   "baslik": "Kafe açarken kimse anlatmıyor",
+   "kategori": "Yeni açılan işletme",
+   "hedef": "Açılışa hazırlanan girişimci",
+   "durum": "Eğitim",
+   "hooks": [
+    [
+     3,
+     "30 gün kala kimse kapanışı anlatmıyor.",
+     "KİMSE ANLATMIYOR"
+    ],
+    [
+     3,
+     "Kafe açarken kimse sana kapanışı anlatmıyor.",
+     "KİMSE ANLATMIYOR"
+    ],
+    [
+     19,
+     "Açılışa 30 gün kaldıysa bu listeyi bugün yap.",
+     "AÇILIŞA 30 GÜN"
+    ]
+   ],
+   "b": [
+    [
+     "30 gün kala kimse kapanışı anlatmıyor.",
+     "Tadilattaki kafe, boya kokusu hissi",
+     "KİMSE ANLATMIYOR"
+    ],
+    [
+     "Makineyi, menüyü, dekoru konuşuyorsun. Kasayı son haftaya bırakıyorsun.",
+     "Espresso makinesi kurulumu",
+     "KASA SON HAFTA"
+    ],
+    [
+     "Sonra ilk gece kasa tutmuyor ve neden tutmadığını bilmiyorsun.",
+     "İlk gece, yorgun sahip",
+     "İLK GECE"
+    ],
+    [
+     "Açılıştan 30 gün önce üç şey yap.",
+     "Kurucu kameraya",
+     "30 GÜN ÖNCE"
+    ],
+    [
+     "Bir: her ürünün maliyetini yaz.",
+     "Not defteri, iki madde",
+     "MALİYET · YETKİ"
+    ],
+    [
+     "İki: kim ne yetkiyle kasaya dokunacak, belirle.",
+     "Not defteri, iki madde (açı değişir)",
+     "MALİYET · YETKİ"
+    ],
+    [
+     "Üç: kapanışın kimde olduğunu ve saatini şimdiden koy.",
+     "Duvardaki çizelge",
+     "KAPANIŞ KİMDE"
+    ],
+    [
+     "Açılış yapacak birini tanıyorsan bu 3 maddeyi ona gönder.",
+     "Kurucu kameraya",
+     "GÖNDER"
+    ],
+    [
+     "Çünkü kimse sana kapanışı anlatmıyor.",
+     "Tadilat kafe, döngü",
+     "KAPANIŞ"
+    ]
+   ],
+   "muzik": "Umutlu, akustik; Ses Koleksiyonu.",
+   "kapak": "Açılıştan 30 gün önce",
+   "cta": "Açılış yapacak birine gönder",
+   "sure": 30,
+   "reklam": "Orta. 'Yeni işletme' hedeflemesi Meta'da güvenilir değil; organik + collab (ekipmancı)."
+  },
+  {
+   "id": "R14",
+   "baslik": "Kapanış rutini, 5 adım",
+   "kategori": "Eğitim",
+   "hedef": "Tüm segmentler",
+   "durum": "Eğitim; ödeme tipi raporu PİLOT",
+   "hooks": [
+    [
+     11,
+     "Kasa kapanışı, 5 adım. Dördüncüsünü kimse yapmıyor.",
+     "5 ADIM"
+    ],
+    [
+     11,
+     "Kasa kapanışı 5 adım. Dördüncüsünü kimse yapmıyor.",
+     "5 ADIM"
+    ],
+    [
+     9,
+     "Bizim kapanış listemizi al. 12 maddeden 5'i burada.",
+     "LİSTEYİ AL"
+    ]
+   ],
+   "b": [
+    [
+     "Kasa kapanışı, 5 adım. Dördüncüsünü kimse yapmıyor.",
+     "Kapanış saati, sandalyeler masada",
+     "5 ADIM"
+    ],
+    [
+     "Bir: masa planında 0 açık masa kalsın.",
+     "Masa planı, hepsi boş",
+     "1 · AÇIK MASA YOK"
+    ],
+    [
+     "İki: nakit ile kartı ayrı say, ayrı yaz.",
+     "Nakit ve POS slipi ayrı",
+     "2 · NAKİT / KART"
+    ],
+    [
+     "Üç: günün ikram ve iptallerine bak.",
+     "Liste ekranı",
+     "3 · İKRAM / İPTAL"
+    ],
+    [
+     "Dört: fireyi yaz.",
+     "Fire kaydı",
+     "4 · FİRE"
+    ],
+    [
+     "Herkes atlıyor, ay sonunda açık olarak geri geliyor.",
+     "Fire kaydı (açı değişir)",
+     "4 · FİRE"
+    ],
+    [
+     "Beş: rakamı tek kişi imzalasın. Kapanış kimdeyse o.",
+     "İmza",
+     "5 · TEK İMZA"
+    ],
+    [
+     "12 maddelik listenin tamamı için yorumlara KASA yaz.",
+     "Kurucu kameraya",
+     "YORUMA: KASA"
+    ],
+    [
+     "5 adım. Dördüncüyü atlama.",
+     "Sandalyeler, döngü",
+     "4 · FİRE"
+    ]
+   ],
+   "muzik": "Sakin, gece; Ses Koleksiyonu.",
+   "kapak": "Kapanış: 5 adım",
+   "cta": "Yorumlara KASA yaz (12 maddelik liste)",
+   "sure": 30,
+   "reklam": "Yüksek. Lead magnet (kontrol listesi) reklamı; WhatsApp veya anlık form."
+  },
+  {
+   "id": "R15",
+   "baslik": "Garson yönetici ekranına giremez",
+   "kategori": "Garson hataları / güvenlik",
+   "hedef": "Kafe, restoran sahibi",
+   "durum": "Rol, PIN, yetki: PİLOT",
+   "hooks": [
+    [
+     1,
+     "5 garsona aynı şifreyi vermeyi bırak.",
+     "AYNI ŞİFRE"
+    ],
+    [
+     1,
+     "Garsonun şifresiyle indirim yapılmış. Kim yaptı, bilen yok.",
+     "KİM YAPTI?"
+    ],
+    [
+     2,
+     "Herkese aynı şifreyi vermeyi bırak.",
+     "AYNI ŞİFRE"
+    ]
+   ],
+   "b": [
+    [
+     "5 garsona aynı şifreyi vermeyi bırak.",
+     "Kasanın yanına yapıştırılmış şifre kâğıdı",
+     "AYNI ŞİFRE"
+    ],
+    [
+     "Kasada herkes her şeyi yapabiliyorsa,",
+     "Kurucu kameraya",
+     "KİM?"
+    ],
+    [
+     "bir şey olduğunda kimin yaptığını bilemezsin.",
+     "Kurucu kameraya (açı değişir)",
+     "KİM?"
+    ],
+    [
+     "TUFAZ'da herkesin kendi PIN'i var.",
+     "PIN ekranı",
+     "HERKESE PIN"
+    ],
+    [
+     "Garson sipariş alır. Ayarlara, rapora, personel ekranına giremez.",
+     "Garson rolü, kilitli menüler",
+     "GARSON = SİPARİŞ"
+    ],
+    [
+     "Yetkiyi sen verirsin, sen alırsın.",
+     "Personel ekranında rol değiştirme",
+     "YETKİ SENDE"
+    ],
+    [
+     "Kasanın yanında şifre kâğıdı varsa bugün sök.",
+     "Kâğıt sökülüyor",
+     "BUGÜN SÖK"
+    ],
+    [
+     "Sonra bu videoyu kaydet.",
+     "Kâğıt sökülüyor (açı değişir)",
+     "BUGÜN SÖK"
+    ],
+    [
+     "Herkese aynı şifre, artık yok.",
+     "Döngü",
+     "AYNI ŞİFRE"
+    ]
+   ],
+   "muzik": "Ses Koleksiyonu, kararlı. SFX: PIN tuş sesi.",
+   "kapak": "Herkese aynı şifre?",
+   "cta": "Kaydet",
+   "sure": 25,
+   "reklam": "Orta-yüksek. Personel sayısı 5+ olan işletmelere."
+  },
+  {
+   "id": "R16",
+   "baslik": "Verin senin",
+   "kategori": "Güven / farklılaşma",
+   "hedef": "Program değiştirmeyi düşünen sahip",
+   "durum": "CSV dışa aktarım: PİLOT",
+   "hooks": [
+    [
+     3,
+     "2 yıllık verin kimde?",
+     "VERİN KİMDE?"
+    ],
+    [
+     3,
+     "Program değiştirirken kimsenin söylemediği şey: verin kimde?",
+     "VERİN KİMDE?"
+    ],
+    [
+     2,
+     "Verini dışarı vermeyen programa girme.",
+     "VERİNİ VERMEYEN"
+    ]
+   ],
+   "b": [
+    [
+     "2 yıllık verin kimde?",
+     "Kutuya konan eski kasa",
+     "VERİN KİMDE?"
+    ],
+    [
+     "Program değiştirirken kimse bunu sormuyor.",
+     "Kutuya konan eski kasa",
+     "KİMSE SORMUYOR"
+    ],
+    [
+     "İki yıllık satışın, ürünlerin, müşterilerin.",
+     "Rapor sayfaları, hızlı",
+     "2 YIL"
+    ],
+    [
+     "Bıraktığında yanında götürebiliyor musun?",
+     "Kurucu kameraya",
+     "GÖTÜREBİLİR MİSİN?"
+    ],
+    [
+     "TUFAZ'da raporu tek tuşla CSV olarak indiriyorsun. Excel'de açılıyor.",
+     "CSV Dışa Aktar butonu, Excel açılıyor",
+     "TEK TUŞ · CSV"
+    ],
+    [
+     "Bizi bıraksan bile verin senin.",
+     "Kurucu, sakin",
+     "VERİN SENİN"
+    ],
+    [
+     "Şu anki programına sor: verimi dışa aktarabilir miyim?",
+     "Kurucu kameraya",
+     "SOR · YAZ"
+    ],
+    [
+     "Cevabı yorumlara yaz.",
+     "Kurucu kameraya (açı değişir)",
+     "SOR · YAZ"
+    ],
+    [
+     "2 yıllık verin kimde?",
+     "Döngü",
+     "VERİN KİMDE?"
+    ]
+   ],
+   "muzik": "Ses Koleksiyonu, güven veren sade ton.",
+   "kapak": "Verin kimde?",
+   "cta": "Yorumlara cevabı yaz",
+   "sure": 26,
+   "reklam": "Yüksek. Rakip kullanan kitleye (rakip adı anılmadan) geçiş reklamı."
+  },
+  {
+   "id": "R17",
+   "baslik": "Sabah ilk neyi soruyorsun?",
+   "kategori": "Yapay zekâ (yapım günlüğü)",
+   "hedef": "Kafe ve restoran sahibi",
+   "durum": "Patron AI GELİŞTİRMEDE. Video soru toplama amaçlı",
+   "hooks": [
+    [
+     16,
+     "Sabah 9'da ilk neyi soruyorsun?",
+     "SABAH İLK SORU"
+    ],
+    [
+     16,
+     "Patronlara sorduk: sabah telefonu açınca ilk neyi soruyorsun?",
+     "SABAH İLK SORU"
+    ],
+    [
+     24,
+     "Patron AI'yı yapıyoruz. Önce patronlara sorduk.",
+     "PATRON AI · YAPIYORUZ"
+    ]
+   ],
+   "b": [
+    [
+     "Sabah 9'da ilk neyi soruyorsun?",
+     "Sabah, kepenk açılıyor",
+     "SABAH İLK SORU"
+    ],
+    [
+     "Ankara'da patronlara sorduk.",
+     "Kepenk açılıyor, sokak",
+     "PATRONLARA SORDUK"
+    ],
+    [
+     "{{patron 1 cevabı, birebir}}",
+     "İzinli röportaj",
+     "{{alıntı}}"
+    ],
+    [
+     "{{patron 2 cevabı, birebir}}",
+     "İzinli röportaj",
+     "{{alıntı}}"
+    ],
+    [
+     "{{patron 3 cevabı, birebir}}",
+     "İzinli röportaj",
+     "{{alıntı}}"
+    ],
+    [
+     "Patron AI'yı bu sorulara cevap vermek için yapıyoruz.",
+     "Kurucu, ofis veya kafe",
+     "YAPIYORUZ · HENÜZ YOK"
+    ],
+    [
+     "Henüz yok.",
+     "Kurucu, ofis veya kafe (açı değişir)",
+     "YAPIYORUZ · HENÜZ YOK"
+    ],
+    [
+     "Senin sabah sorun ne?",
+     "Kurucu kameraya",
+     "YORUMA: ERKEN"
+    ],
+    [
+     "Yorumlara ERKEN yaz, yanına sorunu ekle.",
+     "Kurucu kameraya (açı değişir)",
+     "YORUMA: ERKEN"
+    ],
+    [
+     "Sabah 9'da ilk soru ne?",
+     "Kepenk, döngü",
+     "İLK SORU?"
+    ]
+   ],
+   "muzik": "Sabah havası, Ses Koleksiyonu.",
+   "kapak": "Sabah ilk soru?",
+   "cta": "Yorumlara ERKEN yaz",
+   "sure": 32,
+   "reklam": "Düşük. Organik; erken erişim listesi büyütme."
+  },
+  {
+   "id": "R18",
+   "baslik": "Pazar 10:30, 30 masa",
+   "kategori": "Öncesi ve sonrası",
+   "hedef": "Kahvaltı salonu",
+   "durum": "Masa planı, QR hesap iste: PİLOT",
+   "hooks": [
+    [
+     13,
+     "Ve 14 numara üçüncü kez hesap istedi.",
+     "14 NUMARA"
+    ],
+    [
+     13,
+     "Pazar 10:30. Solda kâğıt adisyon, sağda masa planı.",
+     "ÖNCESİ / SONRASI"
+    ],
+    [
+     10,
+     "Kahvaltı salonun pazar sabahı kilitleniyorsa, bu 25 saniye.",
+     "PAZAR 10:30"
+    ]
+   ],
+   "b": [
+    [
+     "Ve 14 numara üçüncü kez hesap istedi.",
+     "Garson koşturuyor, el kaldıran müşteri",
+     "14 NUMARA"
+    ],
+    [
+     "Pazar 10:30. 30 masa dolu. Kâğıt adisyonla böyle.",
+     "Solda: kâğıt adisyonlar, karışık tezgâh",
+     "ÖNCESİ"
+    ],
+    [
+     "Aynı sabah, masa planıyla böyle.",
+     "Sağda: masa planı ekranı",
+     "SONRASI"
+    ],
+    [
+     "Hesap isteyen masa sarı yanıyor. Garson sıradakine gidiyor.",
+     "Masa planında sarı masa",
+     "SARI = HESAP"
+    ],
+    [
+     "Ödeyen masa boşalıyor, yeni misafir oturuyor.",
+     "Masa boşalıp doluyor",
+     "MASA DÖNÜYOR"
+    ],
+    [
+     "Kahvaltı salonun varsa yorumlara KASA yaz, pazardan önce kuralım.",
+     "Kurucu kameraya",
+     "YORUMA: KASA"
+    ],
+    [
+     "14 numara bir kez istedi, yetti.",
+     "Döngü",
+     "14 NUMARA"
+    ]
+   ],
+   "muzik": "Hareketli sabah ritmi; Ses Koleksiyonu.",
+   "kapak": "Pazar 10:30, 30 masa",
+   "cta": "Yorumlara KASA yaz",
+   "sure": 27,
+   "reklam": "Çok yüksek. Kahvaltı salonu hedefli, perşembe-cuma yayın. Not: 'pazardan önce kuralım' sözü kurulum kapasitesine bağlı {{doğrula}}."
+  },
+  {
+   "id": "R19",
+   "baslik": "Kasada açık çıkınca",
+   "kategori": "İşletme sahiplerinin mizahı",
+   "hedef": "Tüm segmentler",
+   "durum": "Skeç; ürün iddiası yok",
+   "hooks": [
+    [
+     21,
+     "Kasada 200 lira açık.",
+     "HERKESİN TEORİSİ"
+    ],
+    [
+     21,
+     "...ve kasada 200 lira açık çıktığında herkesin bir teorisi vardı.",
+     "HERKESİN TEORİSİ"
+    ],
+    [
+     14,
+     "Kafe sahipleri, bu sahneyi kaç kez yaşadınız?",
+     "KAÇ KEZ?"
+    ]
+   ],
+   "b": [
+    [
+     "Kasada 200 lira açık.",
+     "Ekip tezgâhın etrafında toplanmış",
+     "HERKESİN TEORİSİ"
+    ],
+    [
+     "Herkesin bir teorisi vardı.",
+     "Ekip tezgâhın etrafında",
+     "HERKESİN TEORİSİ"
+    ],
+    [
+     "Barista: makine bozuk çıkardı.",
+     "Barista omuz silkiyor",
+     "BARİSTA: MAKİNE"
+    ],
+    [
+     "Garson: 5 numara bahşiş bıraktı, kasaya koydum.",
+     "Garson emin",
+     "GARSON: BAHŞİŞ"
+    ],
+    [
+     "Mutfak: biz kasaya dokunmuyoruz ki.",
+     "Aşçı elleri havada",
+     "MUTFAK: DOKUNMADIK"
+    ],
+    [
+     "Patron: ben yine çay ısmarladım galiba.",
+     "Patron kameraya, utangaç",
+     "PATRON: ...ÇAY"
+    ],
+    [
+     "Kasa yalan söylemez. Yazılmayanı da söylemez.",
+     "Kurucu kameraya, ciddi",
+     "YAZILMAYANI SÖYLEMEZ"
+    ],
+    [
+     "Bu sahneyi yaşayan birini etiketle değil, ona gönder.",
+     "Ekip gülüyor",
+     "GÖNDER"
+    ],
+    [
+     "Kasada 200 lira açık. Herkesin bir teorisi var.",
+     "Döngü",
+     "TEORİ"
+    ]
+   ],
+   "muzik": "Komik gerilim; Ses Koleksiyonu. SFX: dramatik zoom sesi her teoride.",
+   "kapak": "Herkesin bir teorisi var",
+   "cta": "Gönder",
+   "sure": 28,
+   "reklam": "Orta. Erişim reklamı olarak soğuk kitlede marka bilinirliği; mizah reklamda daha az dönüştürür."
+  },
+  {
+   "id": "R20",
+   "baslik": "İnternet kesilince ne oluyor?",
+   "kategori": "İtiraz / güven",
+   "hedef": "Tüm segmentler",
+   "durum": "YAYIN KOŞULU: gerçek kesinti testi yapılmadan çekilmez. Yerel çalışma prototipte muhtemel, doğrulanmadı",
+   "hooks": [
+    [
+     16,
+     "\"İnternet gidince ne oluyor?\" Her demoda soruluyor. Test ettik.",
+     "İNTERNET GİDİNCE?"
+    ],
+    [
+     18,
+     "Modemi şimdi fişten çekiyorum. İzle.",
+     "FİŞTEN ÇEKİYORUM"
+    ],
+    [
+     6,
+     "Modemi 30 dakika kapattık. Gerçek sonuç bu.",
+     "30 DAKİKA"
+    ]
+   ],
+   "b": [
+    [
+     "Modemi şimdi fişten çekiyorum. İzle.",
+     "Modem fişi çekiliyor, ışıklar sönüyor",
+     "FİŞTEN ÇEKİYORUM"
+    ],
+    [
+     "İnternet gidince ne oluyor diye her demoda soruluyor.",
+     "Kurucu kameraya",
+     "HER DEMODA"
+    ],
+    [
+     "{{test sonucu: sipariş alınabiliyor mu}}",
+     "Tablette sipariş, internet ikonu kapalı",
+     "{{sonuç}}"
+    ],
+    [
+     "{{test sonucu: yazıcı çalışıyor mu}}",
+     "Yazıcıdan fiş",
+     "{{sonuç}}"
+    ],
+    [
+     "{{internet gelince ne oluyor}}",
+     "Modem takılıyor",
+     "{{sonuç}}"
+    ],
+    [
+     "{{dürüst sınır: ne çalışmıyor}}",
+     "Kurucu kameraya",
+     "{{sınır}}"
+    ],
+    [
+     "Senin işletmende internet ayda kaç kez gidiyor? Yorumlara yaz.",
+     "Kurucu kameraya",
+     "AYDA KAÇ KEZ?"
+    ],
+    [
+     "Fişten çektik, gördün.",
+     "Modem, döngü",
+     "FİŞ"
+    ]
+   ],
+   "muzik": "Gerilim, sessizlik anı; Ses Koleksiyonu.",
+   "kapak": "Modemi fişten çektik",
+   "cta": "Yorumlara yaz",
+   "sure": 30,
+   "reklam": "Çok yüksek (test olumluysa). Ama robotPOS sloganına benzememeli; kanıt göstermek slogandan farklı."
+  }
+ ]
+}
