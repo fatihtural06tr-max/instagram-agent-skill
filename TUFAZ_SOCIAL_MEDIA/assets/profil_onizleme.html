@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TUFAZ Profil Önizleme</title>
+<style>
+:root{--bg:#ffffff;--page:#eef1f5;--ink:#0f1115;--muted:#6b7280;--line:#e5e7eb;--btn:#efefef;--blue:#2563EB;--amber:#F59E0B}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0b0d10;--page:#050608;--ink:#f3f4f6;--muted:#9ca3af;--line:#23262d;--btn:#1f2329}}
+:root[data-theme="dark"]{--bg:#0b0d10;--page:#050608;--ink:#f3f4f6;--muted:#9ca3af;--line:#23262d;--btn:#1f2329}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--page);color:var(--ink);font-family:Inter,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.note{max-width:430px;margin:0 auto;padding:10px 16px;font-size:12px;color:var(--muted);text-align:center}
+.phone{max-width:430px;margin:0 auto 40px;background:var(--bg);min-height:100vh;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;font-weight:700;font-size:20px}
+.top small{font-size:12px;color:var(--muted);font-weight:500}
+.head{display:flex;align-items:center;gap:24px;padding:8px 16px}
+.ring{width:92px;height:92px;border-radius:50%;padding:3px;background:conic-gradient(var(--amber),#fbbf24,var(--amber));flex:none}
+.ring img{width:100%;height:100%;border-radius:50%;border:3px solid var(--bg);display:block;object-fit:cover}
+.stats{display:flex;flex:1;justify-content:space-around;text-align:center}
+.stats b{display:block;font-size:17px}.stats span{font-size:13px;color:var(--muted)}
+.bio{padding:10px 16px 0;font-size:14px;line-height:1.4}
+.bio .name{font-weight:700}.bio .cat{color:var(--muted)}.bio .link{color:#1e3a8a;font-weight:600}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .bio .link{color:#93c5fd}}
+.btns{display:flex;gap:6px;padding:12px 16px}
+.btns div{flex:1;text-align:center;background:var(--btn);border-radius:8px;padding:8px 0;font-weight:600;font-size:14px}
+.btns .f{background:var(--blue);color:#fff}
+.hl{display:flex;gap:14px;padding:8px 16px 14px;overflow-x:auto}
+.hl figure{text-align:center;flex:none}
+.hl .c{width:64px;height:64px;border-radius:50%;border:1px solid var(--line);padding:3px}
+.hl .c img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.hl figcaption{font-size:12px;margin-top:5px;max-width:70px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tabs{display:flex;border-top:1px solid var(--line)}
+.tabs div{flex:1;text-align:center;padding:10px 0;font-size:13px;color:var(--muted);cursor:pointer}
+.tabs .on{color:var(--ink);border-bottom:2px solid var(--ink);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.cell{position:relative;aspect-ratio:4/5;cursor:pointer;overflow:hidden;background:#111}
+.cell img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:6px;right:6px;color:#fff;font-size:12px;font-weight:800;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.pin{position:absolute;top:6px;left:6px;color:#fff;font-size:12px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
+.modal.on{display:flex}
+.box{background:var(--bg);color:var(--ink);max-width:430px;width:100%;max-height:94vh;overflow:auto;border-radius:12px}
+.sl{position:relative;background:#000}
+.sl img{width:100%;display:block}
+.nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.9);color:#111;border:none;border-radius:50%;width:34px;height:34px;font-size:18px;cursor:pointer}
+.prev{left:8px}.nextb{right:8px}
+.dots{text-align:center;font-size:12px;color:var(--muted);padding:6px}
+.cap{padding:8px 14px 16px;font-size:14px;line-height:1.45;white-space:pre-wrap;word-break:break-word}
+.cap b{font-weight:700}.more{color:var(--muted);cursor:pointer}
+.meta{padding:0 14px 14px;font-size:12px;color:var(--muted)}
+.close{display:block;margin:0 auto 14px;background:var(--btn);border:none;border-radius:8px;padding:8px 18px;font-weight:600;color:var(--ink);cursor:pointer}
+</style>
+</head>
+<body>
+<div class="note">Taslak önizleme · gerçek bir Instagram sayfası değildir · görseller <code>assets/</code> klasöründen</div>
+<div class="phone">
+  <div class="top"><span>tufazpos</span><small id="mode">ilk 12</small></div>
+  <div class="head">
+    <div class="ring"><img src="logos/tufaz_profil_1080.png" alt="TUFAZ profil fotoğrafı"></div>
+    <div class="stats"><div><b>12</b><span>gönderi</span></div><div><b>–</b><span>takipçi</span></div><div><b>–</b><span>takip</span></div></div>
+  </div>
+  <div class="bio">
+    <div class="name">TUFAZ POS · Adisyon ve Kasa</div>
+    <div class="cat">Yazılım</div>
+    <div>15 dakikalık demo, kendi menünle.<br>Masa aç, QR'dan sipariş ver, kârı gör.<br>WhatsApp'tan KASA yaz ↓</div>
+    <div class="link">wa.me/90{{numara}}</div>
+  </div>
+  <div class="btns"><div class="f">Takip et</div><div>Mesaj</div><div>WhatsApp</div></div>
+  <div class="hl"><figure><div class="c"><img src="highlights/demo.png" alt="Demo"></div><figcaption>Demo</figcaption></figure><figure><div class="c"><img src="highlights/fiyat.png" alt="Fiyat"></div><figcaption>Fiyat</figcaption></figure><figure><div class="c"><img src="highlights/nasil_calisir.png" alt="Nasıl çalışır"></div><figcaption>Nasıl çalışır</figcaption></figure><figure><div class="c"><img src="highlights/sorular.png" alt="Sorular"></div><figcaption>Sorular</figcaption></figure><figure><div class="c"><img src="highlights/biz_kimiz.png" alt="Biz kimiz"></div><figcaption>Biz kimiz</figcaption></figure><figure><div class="c"><img src="highlights/yapim_gunlugu.png" alt="Yapım günlüğü"></div><figcaption>Yapım günlüğü</figcaption></figure></div>
+  <div class="tabs"><div class="on" data-n="12">▦ 12 gönderi</div><div data-n="9">▦ ilk 9</div></div>
+  <div class="grid" id="grid"></div>
+</div>
+<div class="modal" id="modal"><div class="box">
+  <div class="sl"><img id="simg" alt=""><button class="nav prev" id="prev">‹</button><button class="nav nextb" id="next">›</button></div>
+  <div class="dots" id="dots"></div>
+  <div class="cap" id="cap"></div>
+  <div class="meta" id="meta"></div>
+  <button class="close" id="close">Kapat</button>
+</div></div>
+<script>
+const POSTS = [{"id": "G01", "format": "carousel", "pinned": true, "cover": "posts/G01_kapak.png", "slides": ["carousels/G01/G01_01.png", "carousels/G01/G01_02.png", "carousels/G01/G01_03.png", "carousels/G01/G01_04.png", "carousels/G01/G01_05.png", "carousels/G01/G01_06.png", "carousels/G01/G01_07.png", "carousels/G01/G01_08.png", "carousels/G01/G01_09.png", "carousels/G01/G01_10.png"], "caption": "Adisyon, mutfak, stok ve kasa. Bir kafede gün içinde olan her şey bu 6 ekrandan geçiyor.\n\nKaydırdıkça sırayla: masa planı, adisyon, QR menü, mutfak ve yazıcı, stok ve fire, rapor. Hepsi aynı adisyon programının parçası, ayrı ayrı ücretli eklenti değil.\n\nKafe, çay bahçesi ve kahvaltı salonları için yapıyoruz. Ankara'dayız.\n\nYorumlara KASA yaz, 15 dakikalık demoyu senin menünle hazırlayalım.\n\n#adisyonprogramı #kafeişletmeciliği #restoranyazılımı #qrmenü", "baslik": "Kasan 6 ekranda", "reel": "", "alt": "Lacivert zeminde 'Kasan 6 ekranda' başlığı. Kaydırıldığında TUFAZ'ın masa planı, adisyon, QR menü, mutfak yazıcısı, stok ve rapor ekranları tek tek gösteriliyor."}, {"id": "G04", "format": "carousel", "pinned": true, "cover": "posts/G04_kapak.png", "slides": ["carousels/G04/G04_01.png", "carousels/G04/G04_02.png", "carousels/G04/G04_03.png", "carousels/G04/G04_04.png", "carousels/G04/G04_05.png", "carousels/G04/G04_06.png", "carousels/G04/G04_07.png", "carousels/G04/G04_08.png", "carousels/G04/G04_09.png", "carousels/G04/G04_10.png"], "caption": "Ay sonu ciro iyi ama hesapta para yoksa, kasa açığı büyük ihtimalle bu 7 kalemde.\n\nHiçbiri hırsızlık değil. İkram, fire, porsiyon, yanlış sipariş, ödemeden kalkan masa, eski fiyat ve karışan ödeme tipi. Hepsi kayda girmediği için görünmüyor.\n\nKafe ve restoran sahipleriyle en çok konuştuğumuz konu bu; maliyet kontrolünün ilk adımı da. Son sayfa bir fiş; her satıra kendi tahminini yaz.\n\nKaydet, ay sonunda kasana bu listeyle bak.\n\n#kafeişletmeciliği #restoranişletmeciliği #maliyetkontrolü #adisyonprogramı", "baslik": "Kasadan kaçan 7 kalem", "reel": "", "alt": "Kâğıt rengi zeminde 'Kasadan kaçan 7 kalem' başlığı. Sonraki sayfalarda yedi kayıp türü, son sayfada boş bir fiş."}, {"id": "G02", "format": "reel", "pinned": true, "cover": "posts/G02_kapak.png", "slides": ["posts/G02_kapak.png"], "caption": "Piyasada onlarca adisyon programı var, biliyoruz. Neden bir tane daha yaptığımızı 30 saniyede anlattım.\n\nKısaca: kafe ve çay bahçesi sahipleri bize hep aynı şeyi söyledi. Program çok, ama akşam kasa tutmayınca nedenini gösteren yok. Telefonu açan da yok.\n\nTUFAZ'ı Ankara'da, bu iki derdi çözmek için yapıyoruz. Fiyatımızı yazıyoruz, demoyu kendimiz yapıyoruz.\n\nSen en çok neye kızıyorsun? Yorumlara yaz, her birine ben cevap vereceğim.\n\n#adisyonprogramı #kafeişletmeciliği #ankara", "baslik": "Neden bir adisyon programı daha?", "reel": "R01", "alt": "TUFAZ'ın kurucusu kameraya konuşuyor; sonunda masa planı ekranı görünüyor."}, {"id": "G12", "format": "reel", "pinned": false, "cover": "posts/G12_kapak.png", "slides": ["posts/G12_kapak.png"], "caption": "Demo dediğimiz şey 15 dakika ve senin menünle oluyor. Videoda baştan sona gösterdim.\n\nÖnce menünün fotoğrafını WhatsApp'tan atıyorsun. Demoda o menü yüklü geliyor: bir masa açıyoruz, QR'dan sipariş veriyoruz, mutfağa düşürüyoruz, hesabı alıyoruz, sonra raporda o siparişin kârına bakıyoruz.\n\nKafe, çay bahçesi ve kahvaltı salonları için. Ankara'daysan yerinde de yapabiliyoruz.\n\nYorumlara KASA yaz, menünü isteyelim.\n\n#adisyonprogramı #kafeişletmeciliği #restoranyazılımı #ankara", "baslik": "15 dakika, kendi menünle", "reel": "R07", "alt": "Kâğıt zeminde '15 dakika, senin menün' başlığı. Videoda bir menü fotoğrafının sisteme girilmesi ve bir masanın baştan sona hesabı."}, {"id": "G11", "format": "carousel", "pinned": false, "cover": "posts/G11_kapak.png", "slides": ["carousels/G11/G11_01.png", "carousels/G11/G11_02.png", "carousels/G11/G11_03.png", "carousels/G11/G11_04.png", "carousels/G11/G11_05.png", "carousels/G11/G11_06.png", "carousels/G11/G11_07.png", "carousels/G11/G11_08.png"], "caption": "Fiyatımız ayda {{fiyat}} TL. Öğrenmek için kimseye telefon numarası vermen gerekmiyor.\n\nİçinde ne olduğunu, ne olmadığını ve kime uygun olmadığımızı da yazdık. e-Fatura, e-Adisyon ve yemek platformu bağlantıları henüz yok, planlıyoruz. Paket servis cironun yarısından fazlaysa bugün sana uygun değiliz.\n\nAdisyon programı seçerken en çok sorulan soru fiyat; cevabını saklamak için bir neden göremiyoruz.\n\nKendi işletmen için hesaplamamızı istersen WhatsApp'tan KASA yaz.\n\n#adisyonprogramı #restoranyazılımı #kafeişletmeciliği", "baslik": "Fiyatımızı yazıyoruz", "reel": "", "alt": "Lacivert zeminde 'Fiyatımızı yazıyoruz' başlığı ve aylık fiyat. İçeride dahil olanlar, henüz olmayanlar ve uygun olmadığımız işletmeler listesi."}, {"id": "G10", "format": "reel", "pinned": false, "cover": "posts/G10_kapak.png", "slides": ["posts/G10_kapak.png"], "caption": "Garson tuşa basıp '7'ye iki çay bir tost' dese, sipariş ekrana düşse ister misin? Yapmadan önce Ankara'da garsonlara sorduk.\n\nBas-Konuş adını verdiğimiz sesli sipariş özelliğini geliştiriyoruz. Henüz yok. Gürültülü salonda çalışır mı, garson utanır mı, patron güvenir mi; önce bunları soruyoruz.\n\nSen garson ya da işletme sahibiysen fikrini yorumlara yaz. Olumsuz cevaplar da işimize yarıyor.\n\n#garson #kafeişletmeciliği #çaybahçesi #restoranyazılımı", "baslik": "Garsona sesle sipariş?", "reel": "R06", "alt": "Ankara'da kafelerde çalışan garsonlara 'sesle sipariş verir misin' diye soruluyor; cevaplar altyazılı."}, {"id": "G09", "format": "carousel", "pinned": false, "cover": "posts/G09_kapak.png", "slides": ["carousels/G09/G09_01.png", "carousels/G09/G09_02.png", "carousels/G09/G09_03.png", "carousels/G09/G09_04.png", "carousels/G09/G09_05.png", "carousels/G09/G09_06.png", "carousels/G09/G09_07.png"], "caption": "Patron AI'yı yapıyoruz. Bu, yapım günlüğünün ilk bölümü ve henüz bitmedi.\n\nHedef basit: sabah raporu olarak 40 tablo değil, 1 cümle görmen. Dünkü satış, biten stok, kayan maliyet. Bunu yapmak için önce doğru veri lazım. Bugün TUFAZ'da ürün başına kâr, saatlik yoğunluk ve stok hareketi var; bir restoran yazılımının yapay zekâ kısmı ancak bunun üstüne kurulabilir.\n\nNe yapmayacağını da yazdık: senin yerine karar vermeyecek.\n\nYorumlara ERKEN yaz, yanına sabah sorduğun ilk soruyu ekle. Erken erişim listesine alalım.\n\n#yapayzeka #restoranyazılımı #kafeişletmeciliği", "baslik": "Patron AI'yı yapıyoruz", "reel": "", "alt": "Lacivert zeminde 'Patron AI'yı yapıyoruz' başlığı ve 'Henüz bitmedi' notu; içeride örnek bir sabah mesajı fişi."}, {"id": "G08", "format": "reel", "pinned": false, "cover": "posts/G08_kapak.png", "slides": ["posts/G08_kapak.png"], "caption": "Garson tek sipariş giriyor: 2 çay, 1 kaşarlı tost. Çay fişi ocaktan, tost fişi mutfaktan çıkıyor.\n\nVideoda gerçek adisyon yazıcısıyla gösterdim.\n\nTUFAZ'da her kategori kendi yazıcısına ya da mutfak ekranına gider. Kâğıt elden ele dolaşmaz, ocakçı tostu, mutfak çayı beklemez.\n\nKahvaltı salonu ve kafelerde yoğun saatte en çok karışan yer burası.\n\nSenin mutfağında kaç yazıcı var? Yorumlara yaz.\n\n#mutfakekranı #kafeişletmeciliği #kahvaltısalonu #adisyonprogramı", "baslik": "Çay ocağa, tost mutfağa", "reel": "R05", "alt": "Bir siparişin iki ayrı termal yazıcıdan aynı anda fiş olarak çıkması; biri çay ocağında, biri mutfakta."}, {"id": "G07", "format": "reel", "pinned": false, "cover": "posts/G07_kapak.png", "slides": ["posts/G07_kapak.png"], "caption": "Okey salonu ya da oyun salonu işletenlere sorum var: masa saatini ve oyun ücretini nasıl tutuyorsun?\n\nDefter mi, kafadan mı, bir program mı? Gece 2'de kapanışta 3 çay, 2 saat oyun ve 1 tost aynı hesapta karışıyor mu?\n\nBu segment için TUFAZ Play'i geliştiriyoruz ve önce sizin nasıl çalıştığınızı öğrenmek istiyoruz. Henüz yok, satmıyoruz, soruyoruz.\n\nYorumlara nasıl tuttuğunu yaz. En çok gelen yönteme göre tasarlayacağız.\n\n#okeysalonu #kahvehane #oyunsalonu #adisyonprogramı", "baslik": "Masa saatini kim tutuyor?", "reel": "R04", "alt": "Koyu zeminde kehribar renkli rakamlarla 'Masa saatini kim tutuyor?' yazısı; arkada okey masası."}, {"id": "G06", "format": "carousel", "pinned": false, "cover": "posts/G06_kapak.png", "slides": ["carousels/G06/G06_01.png", "carousels/G06/G06_02.png", "carousels/G06/G06_03.png", "carousels/G06/G06_04.png", "carousels/G06/G06_05.png", "carousels/G06/G06_06.png", "carousels/G06/G06_07.png", "carousels/G06/G06_08.png", "carousels/G06/G06_09.png"], "caption": "Kafede fire hiç bitmez. Bitmesi gereken şey, firenin kâğıtta kalması.\n\nFire kaydını 5 adımda anlattım: her akşam aynı saatte, sebebiyle, birim olarak, haftalık tek rakam ve en çok fire veren 3 ürün. Pastane ve kahvaltı salonlarında stok takibine başlamanın 0 liralık yolu bu.\n\nTUFAZ'da stok ekranında fire hareketi ve minimum stok uyarısı var. Reçeteye göre otomatik düşüm üzerinde çalışıyoruz.\n\nKaydet, pazartesi sabahı aç.\n\n#stoktakibi #kafeişletmeciliği #pastane #maliyetkontrolü", "baslik": "Çöpe gideni yaz", "reel": "", "alt": "Kâğıt zeminde 'Çöpe gideni yaz' başlığı; içeride fire kaydının beş adımı ve stok ekranından bir kırpıntı."}, {"id": "G05", "format": "reel", "pinned": false, "cover": "posts/G05_kapak.png", "slides": ["posts/G05_kapak.png"], "caption": "Müşteri el kaldırıyor, garson görmüyor, masa bekliyor. Bunu QR menüyle nasıl kestiğimizi gerçek telefonla gösterdim.\n\nMasadaki QR'ı okutan müşteri menüyü açıyor, garson çağırma ya da hesap isteme butonuna basıyor. Kasadaki ekranda o masanın durumu anında değişiyor.\n\nÇay bahçesi ve kahvaltı salonu gibi masası çok, garsonu az işletmeler için yaptık.\n\nKendi masalarında denemek istersen yorumlara KASA yaz.\n\n#qrmenü #kafeişletmeciliği #çaybahçesi #adisyonprogramı", "baslik": "El kaldırmaya son", "reel": "R03", "alt": "Bir müşteri masadaki QR kodu telefonla okutuyor, 'Garson Çağır' butonuna basıyor; kasa ekranında masa rengi değişiyor."}, {"id": "G03", "format": "reel", "pinned": false, "cover": "posts/G03_kapak.png", "slides": ["posts/G03_kapak.png"], "caption": "Kasa kapanışında açık çıkıyorsa çoğu zaman hırsızlık değil, kayıtsızlıktır. Videoda en sık 4 nedeni saydım.\n\nİkram yazılmıyor, fire yazılmıyor, kartla nakit karışıyor, ödemeden kalkan masa fark edilmiyor. Dördü de kafe ve restoranlarda her gün oluyor.\n\nBu listeyi ortağına veya kasiyerine gönder, bu akşam kapanışta birlikte bakın.\n\n#kafeişletmeciliği #restoranişletmeciliği #kasakapanışı", "baslik": "Kasa neden tutmuyor?", "reel": "R02", "alt": "Kâğıt rengi zeminde fiş tasarımı; 'Kasa neden tutmuyor?' başlığı ve dört satır neden."}];
+const grid = document.getElementById('grid');
+function draw(n){
+  grid.innerHTML = '';
+  POSTS.slice(0, n).forEach((p, i) => {
+    const d = document.createElement('div'); d.className = 'cell';
+    d.innerHTML = '<img src="' + p.cover + '" alt="' + p.alt.replace(/"/g,'&quot;') + '">' +
+      (p.pinned ? '<span class="pin">📌</span>' : '') +
+      '<span class="badge">' + (p.format === 'carousel' ? '❐ ' + p.slides.length : '▶') + '</span>';
+    d.onclick = () => open(i); grid.appendChild(d);
+  });
+  document.getElementById('mode').textContent = n === 9 ? 'ilk 9' : 'ilk 12';
+}
+document.querySelectorAll('.tabs div').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tabs div').forEach(x => x.classList.remove('on')); t.classList.add('on'); draw(+t.dataset.n);
+});
+let cur = null, idx = 0, full = false;
+function render(){
+  const p = POSTS[cur];
+  document.getElementById('simg').src = p.slides[idx];
+  document.getElementById('simg').alt = p.alt;
+  document.getElementById('dots').textContent = p.slides.length > 1 ? (idx + 1) + ' / ' + p.slides.length : (p.reel ? 'Reels kapağı · senaryo ' + p.reel : '');
+  document.getElementById('prev').style.display = document.getElementById('next').style.display = p.slides.length > 1 ? '' : 'none';
+  const cap = p.caption, cut = 125;
+  const el = document.getElementById('cap');
+  if (!full && cap.length > cut) { el.innerHTML = '<b>tufazpos</b> ' + esc(cap.slice(0, cut)) + '<span class="more"> ... daha fazla</span>'; el.querySelector('.more').onclick = () => { full = true; render(); }; }
+  else el.innerHTML = '<b>tufazpos</b> ' + esc(cap);
+  document.getElementById('meta').textContent = p.id + ' · ' + p.baslik + ' · açıklama ' + cap.length + ' karakter';
+}
+function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+function open(i){ cur = i; idx = 0; full = false; render(); document.getElementById('modal').classList.add('on'); }
+document.getElementById('prev').onclick = () => { const n = POSTS[cur].slides.length; idx = (idx - 1 + n) % n; render(); };
+document.getElementById('next').onclick = () => { const n = POSTS[cur].slides.length; idx = (idx + 1) % n; render(); };
+document.getElementById('close').onclick = () => document.getElementById('modal').classList.remove('on');
+document.getElementById('modal').onclick = (e) => { if (e.target.id === 'modal') document.getElementById('modal').classList.remove('on'); };
+draw(12);
+</script>
+</body>
+</html>
