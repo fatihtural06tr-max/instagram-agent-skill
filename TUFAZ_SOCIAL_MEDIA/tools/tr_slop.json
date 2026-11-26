@@ -2,66 +2,311 @@
   "version": "1.0",
   "note": "TUFAZ için Türkçe klişe ve yasaklı iddia sözlüğü. skills/ig-human/slop.json İngilizce olduğu için Türkçe metni yakalamıyor. Bu dosya düzenlenmek için var.",
   "klise": [
-    ["günümüzün hızla değişen dünyasında", ""],
-    ["hızla değişen dünyada", ""],
-    ["dijital çağda", ""],
-    ["bir üst seviyeye taşıyın", "büyütün"],
-    ["bir üst seviyeye taşı", "büyüt"],
-    ["oyunun kurallarını değiştiren", "farklı"],
-    ["oyunun kurallarını değiştiriyor", "işi değiştiriyor"],
-    ["devrim niteliğinde", "yeni"],
-    ["çığır açan", "yeni"],
-    ["yenilikçi çözümler", "çözümler"],
-    ["yenilikçi çözüm", "çözüm"],
-    ["uçtan uca", "baştan sona"],
-    ["sorunsuz bir deneyim", "rahat bir kullanım"],
-    ["kusursuz", "düzgün"],
-    ["sorunsuz", "rahat"],
-    ["eşsiz", "farklı"],
-    ["benzersiz", "farklı"],
-    ["mükemmel", "iyi"],
-    ["harika", "iyi"],
-    ["muhteşem", "iyi"],
-    ["sizi bekliyor", "hazır"],
-    ["hemen keşfedin", ""],
-    ["keşfetmeye hazır mısınız", ""],
-    ["fırsatı kaçırmayın", ""],
-    ["kaçırmayın", ""],
-    ["hayatınızı kolaylaştıran", "işinizi azaltan"],
-    ["hayatınızı kolaylaştırır", "işinizi azaltır"],
-    ["güvenilir çözüm ortağınız", ""],
-    ["çözüm ortağınız", ""],
-    ["dijital dönüşüm yolculuğu", "dijitale geçiş"],
-    ["dijital dönüşüm", "dijitale geçiş"],
-    ["sinerji", "birlikte çalışma"],
-    ["katma değer", "fayda"],
-    ["müşteri deneyimini zirveye", "müşteriyi memnun"],
-    ["verimliliği maksimize", "işi hızlandır"],
-    ["maksimum verim", "daha az iş"],
-    ["tek tıkla her şey", "tek ekranda"],
-    ["artık çok kolay", "kolay"],
-    ["bu videoda size", ""],
-    ["merhaba arkadaşlar", ""],
-    ["selam arkadaşlar", ""],
-    ["takipte kalın", ""],
-    ["beğenmeyi unutmayın", ""],
-    ["arkadaşını etiketle", ""],
-    ["kaydırmayı bırak", ""]
+    [
+      "günümüzün hızla değişen dünyasında",
+      ""
+    ],
+    [
+      "hızla değişen dünyada",
+      ""
+    ],
+    [
+      "dijital çağda",
+      ""
+    ],
+    [
+      "bir üst seviyeye taşıyın",
+      "büyütün"
+    ],
+    [
+      "bir üst seviyeye taşı",
+      "büyüt"
+    ],
+    [
+      "oyunun kurallarını değiştiren",
+      "farklı"
+    ],
+    [
+      "oyunun kurallarını değiştiriyor",
+      "işi değiştiriyor"
+    ],
+    [
+      "devrim niteliğinde",
+      "yeni"
+    ],
+    [
+      "çığır açan",
+      "yeni"
+    ],
+    [
+      "yenilikçi çözümler",
+      "çözümler"
+    ],
+    [
+      "yenilikçi çözüm",
+      "çözüm"
+    ],
+    [
+      "uçtan uca",
+      "baştan sona"
+    ],
+    [
+      "sorunsuz bir deneyim",
+      "rahat bir kullanım"
+    ],
+    [
+      "kusursuz",
+      "düzgün"
+    ],
+    [
+      "sorunsuz",
+      "rahat"
+    ],
+    [
+      "eşsiz",
+      "farklı"
+    ],
+    [
+      "benzersiz",
+      "farklı"
+    ],
+    [
+      "mükemmel",
+      "iyi"
+    ],
+    [
+      "harika",
+      "iyi"
+    ],
+    [
+      "muhteşem",
+      "iyi"
+    ],
+    [
+      "sizi bekliyor",
+      "hazır"
+    ],
+    [
+      "hemen keşfedin",
+      ""
+    ],
+    [
+      "keşfetmeye hazır mısınız",
+      ""
+    ],
+    [
+      "fırsatı kaçırmayın",
+      ""
+    ],
+    [
+      "kaçırmayın",
+      ""
+    ],
+    [
+      "hayatınızı kolaylaştıran",
+      "işinizi azaltan"
+    ],
+    [
+      "hayatınızı kolaylaştırır",
+      "işinizi azaltır"
+    ],
+    [
+      "güvenilir çözüm ortağınız",
+      ""
+    ],
+    [
+      "çözüm ortağınız",
+      ""
+    ],
+    [
+      "dijital dönüşüm yolculuğu",
+      "dijitale geçiş"
+    ],
+    [
+      "dijital dönüşüm",
+      "dijitale geçiş"
+    ],
+    [
+      "sinerji",
+      "birlikte çalışma"
+    ],
+    [
+      "katma değer",
+      "fayda"
+    ],
+    [
+      "müşteri deneyimini zirveye",
+      "müşteriyi memnun"
+    ],
+    [
+      "verimliliği maksimize",
+      "işi hızlandır"
+    ],
+    [
+      "maksimum verim",
+      "daha az iş"
+    ],
+    [
+      "tek tıkla her şey",
+      "tek ekranda"
+    ],
+    [
+      "artık çok kolay",
+      "kolay"
+    ],
+    [
+      "bu videoda size",
+      ""
+    ],
+    [
+      "merhaba arkadaşlar",
+      ""
+    ],
+    [
+      "selam arkadaşlar",
+      ""
+    ],
+    [
+      "takipte kalın",
+      ""
+    ],
+    [
+      "beğenmeyi unutmayın",
+      ""
+    ],
+    [
+      "arkadaşını etiketle",
+      ""
+    ],
+    [
+      "kaydırmayı bırak",
+      ""
+    ]
   ],
   "yasak_iddia": [
-    "garanti", "garantili", "%100", "yüzde yüz", "en iyi", "en ucuz", "türkiye'nin ilk", "dünyanın ilk",
-    "sınırsız", "hiç kesilmez", "asla durmaz", "sıfır hata", "hatasız", "kesin kazanç", "kazancınızı katlayın",
-    "binlerce işletme", "yüzlerce işletme", "müşterilerimiz", "mutlu müşteri", "son fırsat", "sadece bugün",
-    "son 3 kontenjan", "stoklar sınırlı", "rakipsiz", "tek çözüm"
+    "garanti",
+    "garantili",
+    "%100",
+    "yüzde yüz",
+    "en iyi",
+    "en ucuz",
+    "türkiye'nin ilk",
+    "dünyanın ilk",
+    "sınırsız",
+    "hiç kesilmez",
+    "asla durmaz",
+    "sıfır hata",
+    "hatasız",
+    "kesin kazanç",
+    "kazancınızı katlayın",
+    "binlerce işletme",
+    "yüzlerce işletme",
+    "müşterilerimiz",
+    "mutlu müşteri",
+    "son fırsat",
+    "sadece bugün",
+    "son 3 kontenjan",
+    "stoklar sınırlı",
+    "rakipsiz",
+    "tek çözüm"
   ],
   "durum_etiketi_gereken": [
-    "patron ai", "patron yapay zek", "bas-konuş", "bas konuş", "sesli sipariş", "sesli komut",
-    "tufaz play", "eğlence modül", "tufaz pro", "tufaz tedarik", "tufaz patron", "tufaz olay",
-    "e-fatura", "e-arşiv", "e-adisyon", "yemeksepeti", "getir", "trendyol", "migros yemek",
-    "rezervasyon", "ön ödeme", "fiziksel pos", "ökc", "yazarkasa", "reçete", "garson uygulaması",
-    "silinen ürün", "iptal kaydı", "kalem silme"
+    "patron ai",
+    "patron yapay zek",
+    "bas-konuş",
+    "bas konuş",
+    "sesli sipariş",
+    "sesli komut",
+    "tufaz play",
+    "eğlence modül",
+    "tufaz pro",
+    "tufaz tedarik",
+    "tufaz patron",
+    "tufaz olay",
+    "e-fatura",
+    "e-arşiv",
+    "e-adisyon",
+    "yemeksepeti",
+    "getir",
+    "trendyol",
+    "migros yemek",
+    "rezervasyon",
+    "ön ödeme",
+    "fiziksel pos",
+    "ökc",
+    "yazarkasa",
+    "reçete",
+    "garson uygulaması",
+    "silinen ürün",
+    "iptal kaydı",
+    "kalem silme"
   ],
-  "durum_etiketleri": ["yakında", "geliştiriyoruz", "geliştirmede", "erken erişim", "yapım günlüğü", "pilot", "test ediyoruz", "üzerinde çalışıyoruz", "henüz yok", "planlıyoruz"],
-  "sayi_kelimeleri": ["iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan", "yüz", "bin", "milyon", "yarım", "çeyrek", "dakika", "saniye", "saat", "lira", "kuruş", "masa", "şube", "garson"],
-  "cagri_kaliplari": ["yorum yaz", "yorumlara", "yazın", " yaz ", "kaydet", "gönder", "dm", "direkt mesaj", "takip et", "tıkla", "whatsapp", "bio", "profildeki", "demo", "ara ", "arayın", "katıl", "listeye"]
+  "durum_etiketleri": [
+    "yakında",
+    "geliştiriyoruz",
+    "geliştirmede",
+    "erken erişim",
+    "yapım günlüğü",
+    "pilot",
+    "test ediyoruz",
+    "üzerinde çalışıyoruz",
+    "henüz yok",
+    "planlıyoruz",
+    "yapıyoruz",
+    "sesini test",
+    "soruyoruz",
+    "örnek"
+  ],
+  "sayi_kelimeleri": [
+    "iki",
+    "üç",
+    "dört",
+    "beş",
+    "altı",
+    "yedi",
+    "sekiz",
+    "dokuz",
+    "on",
+    "yirmi",
+    "otuz",
+    "kırk",
+    "elli",
+    "altmış",
+    "yetmiş",
+    "seksen",
+    "doksan",
+    "yüz",
+    "bin",
+    "milyon",
+    "yarım",
+    "çeyrek",
+    "dakika",
+    "saniye",
+    "saat",
+    "lira",
+    "kuruş",
+    "masa",
+    "şube",
+    "garson"
+  ],
+  "cagri_kaliplari": [
+    "yorum yaz",
+    "yorumlara",
+    "yazın",
+    " yaz ",
+    "kaydet",
+    "gönder",
+    "dm",
+    "direkt mesaj",
+    "takip et",
+    "tıkla",
+    "whatsapp",
+    "bio",
+    "profildeki",
+    "demo",
+    "ara ",
+    "arayın",
+    "katıl",
+    "listeye"
+  ]
 }

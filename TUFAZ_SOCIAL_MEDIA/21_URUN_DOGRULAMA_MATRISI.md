@@ -21,7 +21,7 @@ Tarih: 26 Kasım 2026
 Her içerikte ve satış konuşmasında bu dört etiketten biri kullanılır:
 
 - **CANLI**: Gerçek bir işletmede en az 30 gün çalıştı, destek ekibi kurulumunu yapabiliyor. Reklamı yapılabilir.
-- **PİLOT**: Kodda var, test edildi ama sahada sınırlı. "Pilot işletmelerle deniyoruz" diye anlatılır, reklamda vaat edilmez.
+- **PİLOT**: Kodda var, çalışıyor ama sahada sınırlı. Organik içerikte gerçek ekranı gösterilebilir ve nasıl çalıştığı anlatılabilir. **Performans veya güvenilirlik vaadi ("hiç kesilmez", "hatasız") ve ücretli reklam, en az bir işletmede 30 gün sorunsuz çalıştıktan sonra.**
 - **GELİŞTİRMEDE**: Kodda yok veya yarım. Yalnızca "yapıyoruz" günlüğü (build in public) olarak anlatılır, erken erişim listesi toplanır.
 - **PLAN**: Fikir aşaması. Instagram'da hiç anlatılmaz.
 
