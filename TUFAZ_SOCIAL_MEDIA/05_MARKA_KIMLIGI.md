@@ -126,4 +126,4 @@ Kurallar: Başlıkta en fazla 6 kelime. Rakamlar her zaman monospace. Tamamı b�
 
 ## 14. Alternatif yön (karar sizin)
 
-Fiş konsepti tutmazsa ikinci yön: **"Gece Kasası"** — tamamen koyu, neon kehribar rakamlar, LED kasa ekranı estetiği. Daha teknolojik, daha az sıcak. Eğlence mekânı ve okey salonu segmentinde daha iyi çalışabilir. İlk 12 gönderide bir tanesi (G07) bu yönde tasarlandı; performansı karşılaştırılabilir.
+Fiş konsepti tutmazsa ikinci yön: **"Gece Kasası"**: tamamen koyu, neon kehribar rakamlar, LED kasa ekranı estetiği. Daha teknolojik, daha az sıcak. Eğlence mekânı ve okey salonu segmentinde daha iyi çalışabilir. İlk 12 gönderide bir tanesi (G07) bu yönde tasarlandı; performansı karşılaştırılabilir.

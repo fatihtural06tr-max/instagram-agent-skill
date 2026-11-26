@@ -26,15 +26,28 @@ Kaynak: `fatihtural06tr-max/instagram-agent-skill` (Jakeschincariol/instagram-ag
 
 | Araç | Türkçe sonucu | Karar |
 | --- | --- | --- |
-| `beats.py` | Süreleri doğru hesaplıyor, döngü (loop) tespiti çalışıyor. "iki çay, üç çay" gibi yazıyla sayıları somut saymıyor | Kullanılıyor. Türkçe kelimeler uzun olduğu için `--wpm 140` ile çalıştırıldı |
-| `hookscore.py` | Selamlamayla açılan kötü hook'u yine en alta atıyor (28,6). Ama iyi Türkçe hook'lar 45-47 aralığında kalıyor çünkü STAKES ve ADDRESS sözlükleri İngilizce | **Sıralama için** kullanılıyor, mutlak puan için değil. 50 eşiği Türkçede geçerli değil |
+| `beats.py` | **Hata bulundu:** kelimeleri `[A-Za-z0-9]` ile sayıyor; Türkçe harfli kelimeler bölünüyor ("müdavime" → "m" + "davime", "çay" → "ay"). Süreler ve "somut kelime" tespiti kayıyor | `tools/tr_hook_araclari.py` katmanıyla çalıştırıldı (Unicode kelime sayımı, Türkçe sayı kelimeleri), `--wpm 140` |
+| `hookscore.py` | Aynı kelime hatası + gerilim, hitap, selamlama sözlükleri İngilizce. Ham hâliyle iyi Türkçe hook 47, "Merhaba arkadaşlar" 28,6 alıyordu | Aynı katmanla: iyi hook 66, "Merhaba arkadaşlar" 11,8 + selamlama cezası. Türkçe ek yapısı yüzünden yine de **sıralama** için kullanılıyor |
 | `caption.py` | Uzunluk, ilk satır, hashtag sınırı (5), link, emoji ve anahtar kelime kontrolleri doğru | Kullanılıyor |
 | `humanize.py` | Uzun tire ve görünmez karakter temizliği doğru | Kullanılıyor |
 | `detect.py` | SLOP ve VOICE kontrolleri İngilizceye göre, Türkçe metinde anlamsız puan veriyor | **Kullanılmıyor**, yerine aşağıdaki araç |
 
-### Bu proje için yazılan ek araç
+### Bu proje için yazılan araçlar (`tools/`)
 
-`tools/tr_kontrol.py` + `tools/tr_slop.json`. Orijinal skill dosyalarına dokunmadan Türkçe tamamlayıcı:
+| Araç | Ne yapar |
+| --- | --- |
+| `tr_kontrol.py` + `tr_slop.json` | Türkçe klişe, yasaklı iddia, durum etiketi, somutluk, hashtag, bio uzunluğu kontrolü |
+| `tr_hook_araclari.py` | `beats.py` ve `hookscore.py`'yi orijinal dosyalara dokunmadan Türkçe uyumlu çalıştırır |
+| `posts.json` → `build_08.py` | İlk 12 gönderinin tek kaynağı; 08 dokümanını lint sonuçlarıyla üretir |
+| `reels.json` → `build_10.py` | 20 Reels senaryosu; hook puanı ve zamanlama gerçek çalıştırmayla |
+| `build_16.py` | 30 günlük takvim CSV'si (başlangıç tarihi parametre) |
+| `reklam_modeli.py` | Meta bütçe senaryoları; gerçek veriyle yeniden çalıştırılır |
+| `render_assets.js` | 95 PNG + kontrol listesi PDF'i (Playwright) |
+| `build_onizleme.py` | Mobil profil önizlemesi HTML |
+
+**Skill paketine geri bildirim:** `beats.py`, `hookscore.py` ve `detect.py`'deki ASCII kelime kalıbı (`[A-Za-z...]`) Latin alfabesi dışındaki harfleri olan bütün dillerde aynı hatayı verir. Upstream'e `re.compile(r"[\w$%'’-]+", re.UNICODE)` önerisiyle bir issue açılabilir (sizin onayınızla).
+
+`tr_kontrol.py` ayrıntısı. Orijinal skill dosyalarına dokunmadan Türkçe tamamlayıcı:
 
 - Türkçe reklam klişeleri (45 kalıp: "bir üst seviyeye taşıyın", "oyunun kurallarını değiştiren", "sorunsuz", "kaçırmayın"...)
 - Yasaklı iddialar ("garanti", "%100", "en iyi", "binlerce işletme", "son 3 kontenjan"...)

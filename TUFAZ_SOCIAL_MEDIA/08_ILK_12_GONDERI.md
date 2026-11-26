@@ -468,7 +468,7 @@ Kontrol: ilk satır 73 karakter · toplam 565/2200 · 3 hashtag · Türkçe kont
 | Anahtar kelimeler | garson, sesli sipariş, kafe |
 | Alt metin | Ankara'da kafelerde çalışan garsonlara 'sesle sipariş verir misin' diye soruluyor; cevaplar altyazılı. |
 | Görsel üretim promptu | Kullanılmaz: gerçek röportaj şart. İzin formu olmadan yüz yayınlanmaz. |
-| A/B alternatifi | Hook B (#12 The Objection): '“Salon çok gürültülü, çalışmaz.” Belki. Sorduk.' Ölçüt: yorum sayısı. |
+| A/B alternatifi | Hook B (#12 The Objection): '"Salon çok gürültülü, çalışmaz." Belki. Sorduk.' Ölçüt: yorum sayısı. |
 | Dosya | `assets/posts/G10_kapak.png`, senaryo: `10_REELS_SENARYOLARI.md` → R06 |
 
 **Kapak metni:** "Sesle sipariş verir misin?" · Senaryonun tamamı, hook alternatifleri, çekim ve kurgu planı: `10_REELS_SENARYOLARI.md` → **R06**
